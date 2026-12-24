@@ -19,35 +19,81 @@ param(
     [switch]$Factory,
     # Provisioning CSV; default is the board file shipped in the repo.
     [string]$Config = 'NERDQAXEPLUS2.cvs',
-    # Merged image name (only used with -Factory).
-    [string]$Output = 'esp-miner-factory-NerdQAxe++-2.0.0-320x170.bin'
+    # Merged image name (only used with -Factory); default depends on the layout.
+    [string]$Output = '',
+    # Build the 480x320 layout (LilyGO T-Display-S3 3.5") instead of 320x170.
+    [switch]$BigScreen,
+    # Build directory; default is build_320x170 (build\ for -BigScreen).
+    [string]$BuildDir = ''
 )
 
-$ErrorActionPreference = 'Stop'
+# Native tools (git's sh, cmake) write warnings to stderr; with 'Stop'
+# PowerShell would turn those into terminating errors. Rely on $LASTEXITCODE.
+$ErrorActionPreference = 'Continue'
 Set-Location -LiteralPath (Split-Path -Parent $MyInvocation.MyCommand.Path)
 
 $idf = $env:IDF_PATH
-if (-not $idf) { $idf = 'C:\esp\v5.3.6\esp-idf' }
-if (-not (Test-Path (Join-Path $idf 'export.ps1'))) {
-    throw "ESP-IDF not found at '$idf' (set IDF_PATH)"
+if (-not $idf -or -not (Test-Path (Join-Path $idf 'tools\idf.py'))) {
+    $idf = $null
+    foreach ($c in @('C:\m\idf-extract\esp-idf-v5.3.6', 'C:\esp\v5.3.6\esp-idf')) {
+        if (Test-Path (Join-Path $c 'tools\idf.py')) { $idf = $c; break }
+    }
+}
+if (-not $idf) { throw "ESP-IDF not found (set IDF_PATH to an esp-idf 5.3.x tree)" }
+
+$pyEnv = $env:IDF_PYTHON_ENV_PATH
+if (-not $pyEnv -or -not (Test-Path (Join-Path $pyEnv 'Scripts\python.exe'))) {
+    foreach ($c in @('C:\m\esp-tools-5.3\python_env\idf5.3_py3.11_env',
+                     'C:\Espressif\python_env\idf5.3_py3.11_env')) {
+        if (Test-Path (Join-Path $c 'Scripts\python.exe')) { $pyEnv = $c; break }
+    }
+}
+if ($pyEnv) { $env:IDF_PYTHON_ENV_PATH = $pyEnv }
+
+# Component Manager cache: the default %LOCALAPPDATA%\Espressif\...\Cache cannot
+# be written by python.exe on this machine (WinError 5 = access denied), which
+# aborts configure while it unpacks mdns. Use a copy next to the IDF tools.
+foreach ($c in @('C:\m\esp-tools-5.3\cm-cache', (Join-Path $PSScriptRoot '.cmcache'))) {
+    if (Test-Path -LiteralPath $c) { $env:IDF_COMPONENT_CACHE_PATH = $c; break }
 }
 
 # Sets PATH for the Xtensa GCC, Python, CMake, Ninja and esptool.
 . (Join-Path $idf 'export.ps1') | Out-Null
 
-$env:BOARD = 'NERDQAXEPLUS2'
-$env:BIGSCREEN = '0'
-$env:RUSTUP_TOOLCHAIN = 'esp'
-
-# cargo/rustup shims (rust_core's CMakeLists does find_program(CARGO cargo)).
-$cargoBin = Join-Path $env:USERPROFILE '.cargo\bin'
-if (Test-Path (Join-Path $cargoBin 'cargo.exe')) {
-    $env:PATH = "$cargoBin;$env:PATH"
+# ccache's default cache (%LOCALAPPDATA%\ccache) is not usable for child
+# processes here: every ccache call stalls instead of compiling. Use a cache
+# under C:\m (or disable ccache) so the build can proceed.
+foreach ($c in @('C:\m\ccache', (Join-Path $PSScriptRoot '.ccache')) ) {
+    if (Test-Path -LiteralPath $c) { $env:CCACHE_DIR = $c; $env:CCACHE_TEMPDIR = $c; break }
 }
 
-# bindgen loads libclang and its sibling LLVM DLLs from this directory.
-$clangBin = Join-Path $env:USERPROFILE '.rustup\toolchains\esp\xtensa-esp32-elf-clang\esp-clang\bin'
-if (Test-Path (Join-Path $clangBin 'libclang.dll')) {
+$env:BOARD = 'NERDQAXEPLUS2'
+$env:BIGSCREEN = if ($BigScreen) { '1' } else { '0' }
+$env:RUSTUP_TOOLCHAIN = 'esp'
+
+# cargo (rust_core's CMakeLists does find_program(CARGO cargo)); with a
+# rustup-less install (C:\m\esp-rust) the registry cache comes from CARGO_HOME.
+$cargoBin = $null
+foreach ($c in @((Join-Path $env:USERPROFILE '.cargo\bin'), 'C:\m\.cargo\bin', 'C:\m\esp-rust\esp\bin')) {
+    if (Test-Path (Join-Path $c 'cargo.exe')) { $cargoBin = $c; break }
+}
+if ($cargoBin) {
+    $env:PATH = "$cargoBin;$env:PATH"
+    if (-not $env:CARGO_HOME -and (Test-Path 'C:\m\.cargo\config.toml')) { $env:CARGO_HOME = 'C:\m\.cargo' }
+    if (-not $env:RUSTUP_HOME -and (Test-Path 'C:\m\.rustup\settings.toml')) { $env:RUSTUP_HOME = 'C:\m\.rustup' }
+}
+# Host-linker workaround of the local install (used by dependency build scripts).
+if (-not $env:RUSTC -and (Test-Path 'C:\m\tools\rustc-route.exe')) { $env:RUSTC = 'C:\m\tools\rustc-route.exe' }
+if (Test-Path 'C:\m\mingw-binutils\mingw64\bin') { $env:PATH = "C:\m\mingw-binutils\mingw64\bin;$env:PATH" }
+
+# bindgen loads libclang (and its sibling LLVM DLLs) from this directory.
+$clangBin = $null
+foreach ($c in @((Join-Path $env:USERPROFILE '.rustup\toolchains\esp\xtensa-esp32-elf-clang\esp-clang\bin'),
+                 'C:\Espressif\tools\esp-clang-libs\esp-21.1.3_20260408\esp-clang\bin',
+                 'C:\m\esp-rust\esp\xtensa-esp32-elf-clang\esp-clang\bin')) {
+    if (Test-Path (Join-Path $c 'libclang.dll')) { $clangBin = $c; break }
+}
+if ($clangBin) {
     $env:PATH = "$clangBin;$env:PATH"
     $env:LIBCLANG_PATH = $clangBin
 }
@@ -55,18 +101,30 @@ if (Test-Path (Join-Path $clangBin 'libclang.dll')) {
 $py = Join-Path $env:IDF_PYTHON_ENV_PATH 'Scripts\python.exe'
 if (-not (Test-Path $py)) { $py = (Get-Command python).Source }
 $idfPy = Join-Path $idf 'tools\idf.py'
-$buildDir = 'build_320x170'
+$buildDir = if ($BuildDir) { $BuildDir } elseif ($BigScreen) { 'build' } else { 'build_320x170' }
+if (-not $Output) { $Output = if ($BigScreen) { 'esp-miner-factory-NerdQAxe++-2.0.0-480x320.bin' } else { 'esp-miner-factory-NerdQAxe++-2.0.0-320x170.bin' } }
 
 # The Web UI is taken from main\http_server\axe-os\dist (already built) so the
 # 320x170 image needs neither npm nor the node toolchain.
 $webArg = '-DBUILD_WEB=OFF'
 
-if (Test-Path (Join-Path $buildDir 'CMakeCache.txt')) {
+# A build directory copied from another checkout (or left over from a failed
+# configure) cannot be reused: drop it instead of failing in CMake.
+$cache = Join-Path $buildDir 'CMakeCache.txt'
+if (Test-Path $buildDir) {
+    $reuse = $false
+    if (Test-Path $cache) {
+        $homeLine = Select-String -LiteralPath $cache -Pattern '^CMAKE_HOME_DIRECTORY:INTERNAL=(.+)$' | Select-Object -First 1
+        $cacheHome = if ($homeLine) { ($homeLine.Matches[0].Groups[1].Value -replace '/', '\').TrimEnd('\') } else { '' }
+        $reuse = ($cacheHome -eq (Get-Location).Path.TrimEnd('\'))
+        if (-not $reuse) { Write-Host "Stale $buildDir (configured for '$cacheHome') - removing" }
+    }
+    if (-not $reuse) { Remove-Item -Recurse -Force -LiteralPath $buildDir }
+}
+
+if (Test-Path $cache) {
     & $py $idfPy -B $buildDir $webArg reconfigure
 } else {
-    # A leftover directory from an interrupted configure blocks set-target
-    # (idf.py refuses to fullclean a non-CMake directory); it is only ours.
-    if (Test-Path $buildDir) { Remove-Item -Recurse -Force -LiteralPath $buildDir }
     & $py $idfPy -B $buildDir $webArg set-target esp32s3
 }
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
