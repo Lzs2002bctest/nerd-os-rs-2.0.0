@@ -23,10 +23,14 @@ set(RUST_LIB "${CARGO_TARGET_DIR}/${RUST_TARGET}/release/librust_core.a")
 # -DRUST_CORE_PANIC_MESSAGES=ON also prints Rust's panic message, but costs
 # about 60 KB of flash for std's formatting and backtrace code.
 option(RUST_CORE_PANIC_MESSAGES "Keep Rust panic messages (~60 KB flash)" OFF)
-if(RUST_CORE_PANIC_MESSAGES)
-    set(BUILD_STD_FEATURES "")
-else()
-    set(BUILD_STD_FEATURES "panic_immediate_abort")
+# Rust 1.100 made panic_immediate_abort a real panic strategy and removed the
+# build-std feature of that name, so only older toolchains get the feature.
+execute_process(COMMAND ${CARGO} --version
+    OUTPUT_VARIABLE RUST_CORE_CARGO_VERSION OUTPUT_STRIP_TRAILING_WHITESPACE)
+string(REGEX MATCH "[0-9]+\\.[0-9]+" RUST_CORE_CARGO_VERSION "${RUST_CORE_CARGO_VERSION}")
+set(BUILD_STD_FEATURES "")
+if(NOT RUST_CORE_PANIC_MESSAGES AND RUST_CORE_CARGO_VERSION VERSION_LESS 1.100)
+    set(BUILD_STD_FEATURES "-Zbuild-std-features=panic_immediate_abort")
 endif()
 
 # GET /api/debug/screen (the display as BMP), for development only
@@ -40,21 +44,12 @@ endif()
 # the Kconfig values for the Rust constants (build.rs, src/sdkconfig.rs)
 idf_build_get_property(RUST_CORE_SDKCONFIG SDKCONFIG)
 
-# 480x320 display layout (BIGSCREEN=1, stored in the CMake cache by the
-# top-level CMakeLists.txt)
-if(DISPLAY_BIGSCREEN)
-    set(RUST_CORE_BIGSCREEN "1")
-else()
-    set(RUST_CORE_BIGSCREEN "0")
-endif()
-
 # cargo tracks its own dependencies, so run it on every build and let it decide.
 add_custom_target(rust_core_cargo
     COMMAND ${CMAKE_COMMAND} -E env CARGO_TARGET_DIR=${CARGO_TARGET_DIR} RUST_CORE_SDKCONFIG=${RUST_CORE_SDKCONFIG}
-            RUST_CORE_BIGSCREEN=${RUST_CORE_BIGSCREEN}
             RUST_CORE_COMPILE_COMMANDS=${CMAKE_BINARY_DIR}/compile_commands.json
             ${CARGO} build --release --locked --target ${RUST_TARGET} ${RUST_FEATURES}
-            -Zbuild-std=std,panic_abort -Zbuild-std-features=${BUILD_STD_FEATURES}
+            -Zbuild-std=std,panic_abort ${BUILD_STD_FEATURES}
     WORKING_DIRECTORY ${COMPONENT_DIR}
     BYPRODUCTS ${RUST_LIB}
     USES_TERMINAL
@@ -64,8 +59,15 @@ add_custom_target(rust_core_cargo
 # rust_core into mbedtls (SHA-256), libsecp256k1, tcp_transport, log and
 # esp_hw_support (esp_fill_random), and the mDNS component (mdns.rs); listing
 # them makes them link after it.
+# ESP-IDF 6 renamed the newlib component to esp_libc (which is required by
+# default); 5.3 still uses newlib.
+if(IDF_VERSION_MAJOR GREATER_EQUAL 6)
+    set(RUST_LIBC esp_libc)
+else()
+    set(RUST_LIBC newlib)
+endif()
 add_prebuilt_library(rust_core_lib ${RUST_LIB}
-    REQUIRES newlib pthread vfs mbedtls libsecp256k1 tcp_transport log esp_hw_support espressif__mdns esp_driver_gpio esp_http_server app_update spiffs esp_eth esp_driver_spi)
+    REQUIRES ${RUST_LIBC} pthread vfs mbedtls libsecp256k1 tcp_transport log esp_hw_support espressif__mdns esp_driver_gpio esp_http_server app_update spiffs esp_eth esp_driver_spi)
 add_dependencies(${COMPONENT_LIB} rust_core_cargo)
 target_link_libraries(${COMPONENT_LIB} INTERFACE rust_core_lib)
 # the display (src/ui.rs) uses LVGL and the fonts and images of main; main references rust_core too, the static libraries are cyclic

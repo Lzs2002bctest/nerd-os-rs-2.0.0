@@ -15,9 +15,11 @@ Set-Location -LiteralPath (Split-Path -Parent $MyInvocation.MyCommand.Path)
 
 # Python of the ESP-IDF environment carries esptool / esptool.py.
 $idf = $env:IDF_PATH
-if (-not $idf) { $idf = 'C:\esp\v5.3.6\esp-idf' }
-$py = Join-Path $env:IDF_PYTHON_ENV_PATH 'Scripts\python.exe'
-if ($env:IDF_PYTHON_ENV_PATH -and (Test-Path $py)) {
+if (-not $idf) { $idf = 'C:\m\idf-extract\esp-idf-v5.3.6' }
+$pyEnvPath = $env:IDF_PYTHON_ENV_PATH
+if (-not $pyEnvPath) { $pyEnvPath = 'C:\m\esp-tools-5.3\python_env\idf5.3_py3.11_env' }
+$py = Join-Path $pyEnvPath 'Scripts\python.exe'
+if (Test-Path $py) {
     $esptool = @($py, '-m', 'esptool')
 } else {
     $esptool = @('esptool.py')
