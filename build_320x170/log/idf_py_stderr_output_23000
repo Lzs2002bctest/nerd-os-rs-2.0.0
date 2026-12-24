@@ -1,0 +1,3 @@
+   Compiling rust_core v0.1.0 (C:\mn\nerd-os-rs-2.0.0\components\rust_core)
+warning: rust_core@0.1.0: idf bindings generated in 6.8998409s
+    Finished `release` profile [optimized + debuginfo] target(s) in 34.35s

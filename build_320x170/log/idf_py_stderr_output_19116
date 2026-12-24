@@ -1,0 +1,61 @@
+   Compiling compiler_builtins v0.1.109
+   Compiling core v0.0.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\core)
+   Compiling libc v0.2.155
+   Compiling std v0.0.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\std)
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling glob v0.3.4
+   Compiling libc v0.2.191
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling regex-syntax v0.8.12
+   Compiling memchr v2.8.3
+   Compiling windows-link v0.2.1
+   Compiling minimal-lexical v0.2.1
+   Compiling generic-array v0.14.7
+   Compiling clang-sys v1.9.1
+   Compiling nom v7.1.3
+   Compiling libloading v0.8.9
+   Compiling bindgen v0.70.1
+   Compiling either v1.19.0
+   Compiling regex-automata v0.4.19
+   Compiling find-msvc-tools v0.1.15
+   Compiling rustc-hash v1.1.0
+   Compiling itertools v0.13.0
+   Compiling bitflags v2.13.2
+   Compiling shlex v2.0.1
+   Compiling shlex v1.3.0
+   Compiling cc v1.11.2
+   Compiling cexpr v0.6.0
+   Compiling regex v1.13.2
+   Compiling syn v2.0.119
+   Compiling rustc-std-workspace-core v1.99.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\rustc-std-workspace-core)
+   Compiling alloc v0.0.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\alloc)
+   Compiling cfg-if v1.0.0
+   Compiling rustc-demangle v0.1.24
+   Compiling unwind v0.0.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\unwind)
+   Compiling rust_core v0.1.0 (C:\mn\nerd-os-rs-2.0.0\components\rust_core)
+   Compiling rustc-std-workspace-alloc v1.99.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\rustc-std-workspace-alloc)
+   Compiling panic_abort v0.0.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\panic_abort)
+   Compiling panic_unwind v0.0.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\panic_unwind)
+   Compiling std_detect v0.1.5 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\stdarch\crates\std_detect)
+   Compiling hashbrown v0.14.5
+   Compiling proc_macro v0.0.0 (C:\Users\Administrator\.rustup\toolchains\esp\lib\rustlib\src\rust\library\proc_macro)
+   Compiling typenum v1.20.1
+   Compiling zeroize v1.8.1
+   Compiling subtle v2.6.1
+   Compiling opaque-debug v0.3.1
+   Compiling cfg-if v1.0.5
+   Compiling bs58 v0.5.1
+   Compiling qrcodegen v1.8.0
+   Compiling bech32 v0.11.1
+   Compiling crypto-common v0.1.7
+   Compiling inout v0.1.4
+   Compiling universal-hash v0.5.1
+   Compiling aead v0.5.2
+   Compiling cipher v0.4.4
+   Compiling poly1305 v0.8.0
+   Compiling chacha20 v0.9.1
+   Compiling chacha20poly1305 v0.10.1
+warning: rust_core@0.1.0: idf bindings generated in 12.6827578s
+    Finished `release` profile [optimized + debuginfo] target(s) in 1m 14s

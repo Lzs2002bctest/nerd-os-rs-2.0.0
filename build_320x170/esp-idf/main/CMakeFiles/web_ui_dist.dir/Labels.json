@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/esp-idf/main/CMakeFiles/web_ui_dist"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/esp-idf/main/CMakeFiles/web_ui_dist.rule"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/esp-idf/main/CMakeFiles/web_ui_dist-complete.rule"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/web_ui_dist/src/web_ui_dist-stamp/web_ui_dist-build.rule"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/web_ui_dist/src/web_ui_dist-stamp/web_ui_dist-configure.rule"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/web_ui_dist/src/web_ui_dist-stamp/web_ui_dist-download.rule"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/web_ui_dist/src/web_ui_dist-stamp/web_ui_dist-install.rule"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/web_ui_dist/src/web_ui_dist-stamp/web_ui_dist-mkdir.rule"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/web_ui_dist/src/web_ui_dist-stamp/web_ui_dist-patch.rule"
+		},
+		{
+			"file" : "C:/mn/nerd-os-rs-2.0.0/build_320x170/web_ui_dist/src/web_ui_dist-stamp/web_ui_dist-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"web_ui_dist"
+		],
+		"name" : "web_ui_dist"
+	}
+}

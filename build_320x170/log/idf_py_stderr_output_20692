@@ -1,0 +1,11 @@
+CMake Warning at C:/esp/v5.3.6/esp-idf/tools/cmake/git_submodules.cmake:4 (message):
+  Git executable was not found.  Git submodule checks will not be executed.
+  If you have any build issues at all, start by adding git executable to the
+  PATH and rerun cmake to not see this warning again.
+Call Stack (most recent call first):
+  C:/esp/v5.3.6/esp-idf/tools/cmake/idf.cmake:41 (include)
+  C:/esp/v5.3.6/esp-idf/tools/cmake/project.cmake:29 (include)
+  CMakeLists.txt:57 (include)
+
+
+info: Choice COMPILER_OPTIMIZATION has multiple active selections. The last one will be used: COMPILER_OPTIMIZATION_DEBUG .

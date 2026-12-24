@@ -1,0 +1,1221 @@
+[0/599] Building rust_core with cargo
+[198/599] Performing configure step for 'bootloader'
+-- Could NOT find Git (missing: GIT_EXECUTABLE) 
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+CMake Warning at C:/esp/v5.3.6/esp-idf/tools/cmake/git_submodules.cmake:4 (message):
+  Git executable was not found.  Git submodule checks will not be executed.
+  If you have any build issues at all, start by adding git executable to the
+  PATH and rerun cmake to not see this warning again.
+Call Stack (most recent call first):
+  C:/esp/v5.3.6/esp-idf/tools/cmake/idf.cmake:41 (include)
+  C:/esp/v5.3.6/esp-idf/tools/cmake/project.cmake:29 (include)
+  CMakeLists.txt:61 (include)
+
+
+-- git rev-parse returned ''
+-- The C compiler identification is GNU 13.2.0
+-- The CXX compiler identification is GNU 13.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: C:/Espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned ''
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+-- Project sdkconfig file C:/mn/nerd-os-rs-2.0.0/sdkconfig
+-- Compiler supported targets: xtensa-esp-elf
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- Bootloader project name: "bootloader" version: 1
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.wdt.ld
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.newlib.ld
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/bootloader/subproject/main/ld/esp32s3/bootloader.ld
+-- Adding linker script C:/esp/v5.3.6/esp-idf/components/bootloader/subproject/main/ld/esp32s3/bootloader.rom.ld
+-- Components: bootloader bootloader_support efuse esp_app_format esp_bootloader_format esp_common esp_hw_support esp_rom esp_system esptool_py freertos hal log main micro-ecc newlib partition_table soc spi_flash xtensa
+-- Component paths: C:/esp/v5.3.6/esp-idf/components/bootloader C:/esp/v5.3.6/esp-idf/components/bootloader_support C:/esp/v5.3.6/esp-idf/components/efuse C:/esp/v5.3.6/esp-idf/components/esp_app_format C:/esp/v5.3.6/esp-idf/components/esp_bootloader_format C:/esp/v5.3.6/esp-idf/components/esp_common C:/esp/v5.3.6/esp-idf/components/esp_hw_support C:/esp/v5.3.6/esp-idf/components/esp_rom C:/esp/v5.3.6/esp-idf/components/esp_system C:/esp/v5.3.6/esp-idf/components/esptool_py C:/esp/v5.3.6/esp-idf/components/freertos C:/esp/v5.3.6/esp-idf/components/hal C:/esp/v5.3.6/esp-idf/components/log C:/esp/v5.3.6/esp-idf/components/bootloader/subproject/main C:/esp/v5.3.6/esp-idf/components/bootloader/subproject/components/micro-ecc C:/esp/v5.3.6/esp-idf/components/newlib C:/esp/v5.3.6/esp-idf/components/partition_table C:/esp/v5.3.6/esp-idf/components/soc C:/esp/v5.3.6/esp-idf/components/spi_flash C:/esp/v5.3.6/esp-idf/components/xtensa
+-- Configuring done (33.4s)
+-- Generating done (4.7s)
+-- Build files have been written to: C:/mn/nerd-os-rs-2.0.0/build_320x170/bootloader
+[417/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/slider/lv_example_slider_2.c.obj
+[419/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/slider/lv_example_slider_1.c.obj
+[420/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/slider/lv_example_slider_3.c.obj
+[421/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/imgbtn/lv_example_imgbtn_1.c.obj
+[422/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/span/lv_example_span_1.c.obj
+[423/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/spinbox/lv_example_spinbox_1.c.obj
+[424/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/spinner/lv_example_spinner_1.c.obj
+[425/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/table/lv_example_table_1.c.obj
+[426/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/table/lv_example_table_2.c.obj
+[427/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/switch/lv_example_switch_1.c.obj
+[428/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/tabview/lv_example_tabview_1.c.obj
+[429/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/tabview/lv_example_tabview_2.c.obj
+[430/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/textarea/lv_example_textarea_1.c.obj
+[431/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/textarea/lv_example_textarea_2.c.obj
+[432/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/textarea/lv_example_textarea_3.c.obj
+[433/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/tileview/lv_example_tileview_1.c.obj
+[434/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/win/lv_example_win_1.c.obj
+[435/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_utils.c.obj
+[436/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_debug.c.obj
+[437/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_responder.c.obj
+[438/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_receive.c.obj
+[439/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_querier.c.obj
+[440/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_netif.c.obj
+[441/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_pcb.c.obj
+[442/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_send.c.obj
+[443/599] Building C object esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/roller/lv_example_roller_3.c.obj
+[444/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_service.c.obj
+[445/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_mem_caps.c.obj
+[446/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_browser.c.obj
+[447/599] Building C object esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_compat.c.obj
+[448/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_cache.c.obj
+[449/599] Linking C static library esp-idf\esp_lcd\libesp_lcd.a
+[450/599] Linking C static library esp-idf\protobuf-c\libprotobuf-c.a
+[451/599] Building C object esp-idf/unity/CMakeFiles/__idf_unity.dir/unity/src/unity.c.obj
+[452/599] Building C object esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_runner.c.obj
+[453/599] Building C object esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_utils_cache.c.obj
+[454/599] Building C object esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_port_esp32.c.obj
+[455/599] Building C object esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_utils_memory.c.obj
+[456/599] Building C object esp-idf/unity/CMakeFiles/__idf_unity.dir/unity_utils_freertos.c.obj
+[457/599] Building C object esp-idf/unity/CMakeFiles/__idf_unity.dir/port/esp/unity_utils_memory_esp.c.obj
+[458/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_networking_lwip.c.obj
+[459/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/constants.pb-c.c.obj
+[460/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/sec0.pb-c.c.obj
+[461/599] Building C object esp-idf/espressif__mdns/CMakeFiles/__idf_espressif__mdns.dir/mdns_console.c.obj
+[462/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/sec1.pb-c.c.obj
+[463/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/sec2.pb-c.c.obj
+[464/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/proto-c/session.pb-c.c.obj
+[465/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/common/protocomm.c.obj
+[466/599] Building CXX object esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/Partition.cpp.obj
+[467/599] Building CXX object esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/SPI_Flash.cpp.obj
+[468/599] Building CXX object esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/WL_Ext_Perf.cpp.obj
+[469/599] Building CXX object esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/WL_Ext_Safe.cpp.obj
+[470/599] Building CXX object esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/crc32.cpp.obj
+[471/599] Building C object esp-idf/esp_https_server/CMakeFiles/__idf_esp_https_server.dir/src/https_server.c.obj
+[472/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/transports/protocomm_console.c.obj
+[473/599] Linking C static library esp-idf\spiffs\libspiffs.a
+[474/599] Building CXX object esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/WL_Flash.cpp.obj
+[475/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/security/security0.c.obj
+[476/599] Linking C static library esp-idf\espressif__mdns\libespressif__mdns.a
+[477/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/crypto/srp6a/esp_srp.c.obj
+[478/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/transports/protocomm_httpd.c.obj
+[479/599] Building C object esp-idf/json/CMakeFiles/__idf_json.dir/cJSON/cJSON_Utils.c.obj
+[480/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/security/security1.c.obj
+[481/599] Building CXX object esp-idf/wear_levelling/CMakeFiles/__idf_wear_levelling.dir/wear_levelling.cpp.obj
+[482/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/security/security2.c.obj
+[483/599] Building C object esp-idf/json/CMakeFiles/__idf_json.dir/cJSON/cJSON.c.obj
+[484/599] Building C object esp-idf/libsecp256k1/CMakeFiles/__idf_libsecp256k1.dir/libsecp256k1/src/precomputed_ecmult.c.obj
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:10,
+                 from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/precomputed_ecmult.c:5:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:78:34: warning: 'secp256k1_fe_impl_normalize' declared 'static' but never defined [-Wunused-function]
+   78 | #  define secp256k1_fe_normalize secp256k1_fe_impl_normalize
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:111:13: note: in expansion of macro 'secp256k1_fe_normalize'
+  111 | static void secp256k1_fe_normalize(secp256k1_fe *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:79:39: warning: 'secp256k1_fe_impl_normalize_weak' declared 'static' but never defined [-Wunused-function]
+   79 | #  define secp256k1_fe_normalize_weak secp256k1_fe_impl_normalize_weak
+      |                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:118:13: note: in expansion of macro 'secp256k1_fe_normalize_weak'
+  118 | static void secp256k1_fe_normalize_weak(secp256k1_fe *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:80:38: warning: 'secp256k1_fe_impl_normalize_var' declared 'static' but never defined [-Wunused-function]
+   80 | #  define secp256k1_fe_normalize_var secp256k1_fe_impl_normalize_var
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:124:13: note: in expansion of macro 'secp256k1_fe_normalize_var'
+  124 | static void secp256k1_fe_normalize_var(secp256k1_fe *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:81:43: warning: 'secp256k1_fe_impl_normalizes_to_zero' declared 'static' but never defined [-Wunused-function]
+   81 | #  define secp256k1_fe_normalizes_to_zero secp256k1_fe_impl_normalizes_to_zero
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:131:12: note: in expansion of macro 'secp256k1_fe_normalizes_to_zero'
+  131 | static int secp256k1_fe_normalizes_to_zero(const secp256k1_fe *r);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:82:47: warning: 'secp256k1_fe_impl_normalizes_to_zero_var' declared 'static' but never defined [-Wunused-function]
+   82 | #  define secp256k1_fe_normalizes_to_zero_var secp256k1_fe_impl_normalizes_to_zero_var
+      |                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:137:12: note: in expansion of macro 'secp256k1_fe_normalizes_to_zero_var'
+  137 | static int secp256k1_fe_normalizes_to_zero_var(const secp256k1_fe *r);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:83:32: warning: 'secp256k1_fe_impl_set_int' declared 'static' but never defined [-Wunused-function]
+   83 | #  define secp256k1_fe_set_int secp256k1_fe_impl_set_int
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:144:13: note: in expansion of macro 'secp256k1_fe_set_int'
+  144 | static void secp256k1_fe_set_int(secp256k1_fe *r, int a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:147:13: warning: 'secp256k1_fe_clear' declared 'static' but never defined [-Wunused-function]
+  147 | static void secp256k1_fe_clear(secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:84:32: warning: 'secp256k1_fe_impl_is_zero' declared 'static' but never defined [-Wunused-function]
+   84 | #  define secp256k1_fe_is_zero secp256k1_fe_impl_is_zero
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:157:12: note: in expansion of macro 'secp256k1_fe_is_zero'
+  157 | static int secp256k1_fe_is_zero(const secp256k1_fe *a);
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:85:31: warning: 'secp256k1_fe_impl_is_odd' declared 'static' but never defined [-Wunused-function]
+   85 | #  define secp256k1_fe_is_odd secp256k1_fe_impl_is_odd
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:164:12: note: in expansion of macro 'secp256k1_fe_is_odd'
+  164 | static int secp256k1_fe_is_odd(const secp256k1_fe *a);
+      |            ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:172:12: warning: 'secp256k1_fe_equal' declared 'static' but never defined [-Wunused-function]
+  172 | static int secp256k1_fe_equal(const secp256k1_fe *a, const secp256k1_fe *b);
+      |            ^~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:86:32: warning: 'secp256k1_fe_impl_cmp_var' declared 'static' but never defined [-Wunused-function]
+   86 | #  define secp256k1_fe_cmp_var secp256k1_fe_impl_cmp_var
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:180:12: note: in expansion of macro 'secp256k1_fe_cmp_var'
+  180 | static int secp256k1_fe_cmp_var(const secp256k1_fe *a, const secp256k1_fe *b);
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:87:36: warning: 'secp256k1_fe_impl_set_b32_mod' declared 'static' but never defined [-Wunused-function]
+   87 | #  define secp256k1_fe_set_b32_mod secp256k1_fe_impl_set_b32_mod
+      |                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:188:13: note: in expansion of macro 'secp256k1_fe_set_b32_mod'
+  188 | static void secp256k1_fe_set_b32_mod(secp256k1_fe *r, const unsigned char *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:88:38: warning: 'secp256k1_fe_impl_set_b32_limit' declared 'static' but never defined [-Wunused-function]
+   88 | #  define secp256k1_fe_set_b32_limit secp256k1_fe_impl_set_b32_limit
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:196:12: note: in expansion of macro 'secp256k1_fe_set_b32_limit'
+  196 | static int secp256k1_fe_set_b32_limit(secp256k1_fe *r, const unsigned char *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:89:32: warning: 'secp256k1_fe_impl_get_b32' declared 'static' but never defined [-Wunused-function]
+   89 | #  define secp256k1_fe_get_b32 secp256k1_fe_impl_get_b32
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:202:13: note: in expansion of macro 'secp256k1_fe_get_b32'
+  202 | static void secp256k1_fe_get_b32(unsigned char *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:90:41: warning: 'secp256k1_fe_impl_negate_unchecked' declared 'static' but never defined [-Wunused-function]
+   90 | #  define secp256k1_fe_negate_unchecked secp256k1_fe_impl_negate_unchecked
+      |                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:217:13: note: in expansion of macro 'secp256k1_fe_negate_unchecked'
+  217 | static void secp256k1_fe_negate_unchecked(secp256k1_fe *r, const secp256k1_fe *a, int m);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:102:32: warning: 'secp256k1_fe_impl_add_int' declared 'static' but never defined [-Wunused-function]
+  102 | #  define secp256k1_fe_add_int secp256k1_fe_impl_add_int
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:224:13: note: in expansion of macro 'secp256k1_fe_add_int'
+  224 | static void secp256k1_fe_add_int(secp256k1_fe *r, int a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:91:42: warning: 'secp256k1_fe_impl_mul_int_unchecked' declared 'static' but never defined [-Wunused-function]
+   91 | #  define secp256k1_fe_mul_int_unchecked secp256k1_fe_impl_mul_int_unchecked
+      |                                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:239:13: note: in expansion of macro 'secp256k1_fe_mul_int_unchecked'
+  239 | static void secp256k1_fe_mul_int_unchecked(secp256k1_fe *r, int a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:92:28: warning: 'secp256k1_fe_impl_add' declared 'static' but never defined [-Wunused-function]
+   92 | #  define secp256k1_fe_add secp256k1_fe_impl_add
+      |                            ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:248:13: note: in expansion of macro 'secp256k1_fe_add'
+  248 | static void secp256k1_fe_add(secp256k1_fe *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:93:28: warning: 'secp256k1_fe_impl_mul' declared 'static' but never defined [-Wunused-function]
+   93 | #  define secp256k1_fe_mul secp256k1_fe_impl_mul
+      |                            ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:258:13: note: in expansion of macro 'secp256k1_fe_mul'
+  258 | static void secp256k1_fe_mul(secp256k1_fe *r, const secp256k1_fe *a, const secp256k1_fe * SECP256K1_RESTRICT b);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:94:28: warning: 'secp256k1_fe_impl_sqr' declared 'static' but never defined [-Wunused-function]
+   94 | #  define secp256k1_fe_sqr secp256k1_fe_impl_sqr
+      |                            ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:267:13: note: in expansion of macro 'secp256k1_fe_sqr'
+  267 | static void secp256k1_fe_sqr(secp256k1_fe *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:278:12: warning: 'secp256k1_fe_sqrt' declared 'static' but never defined [-Wunused-function]
+  278 | static int secp256k1_fe_sqrt(secp256k1_fe * SECP256K1_RESTRICT r, const secp256k1_fe * SECP256K1_RESTRICT a);
+      |            ^~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:98:28: warning: 'secp256k1_fe_impl_inv' declared 'static' but never defined [-Wunused-function]
+   98 | #  define secp256k1_fe_inv secp256k1_fe_impl_inv
+      |                            ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:287:13: note: in expansion of macro 'secp256k1_fe_inv'
+  287 | static void secp256k1_fe_inv(secp256k1_fe *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:99:32: warning: 'secp256k1_fe_impl_inv_var' declared 'static' but never defined [-Wunused-function]
+   99 | #  define secp256k1_fe_inv_var secp256k1_fe_impl_inv_var
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:293:13: note: in expansion of macro 'secp256k1_fe_inv_var'
+  293 | static void secp256k1_fe_inv_var(secp256k1_fe *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:96:35: warning: 'secp256k1_fe_impl_to_storage' declared 'static' but never defined [-Wunused-function]
+   96 | #  define secp256k1_fe_to_storage secp256k1_fe_impl_to_storage
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:300:13: note: in expansion of macro 'secp256k1_fe_to_storage'
+  300 | static void secp256k1_fe_to_storage(secp256k1_fe_storage *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:97:37: warning: 'secp256k1_fe_impl_from_storage' declared 'static' but never defined [-Wunused-function]
+   97 | #  define secp256k1_fe_from_storage secp256k1_fe_impl_from_storage
+      |                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:308:13: note: in expansion of macro 'secp256k1_fe_from_storage'
+  308 | static void secp256k1_fe_from_storage(secp256k1_fe *r, const secp256k1_fe_storage *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:311:13: warning: 'secp256k1_fe_storage_cmov' declared 'static' but never defined [-Wunused-function]
+  311 | static void secp256k1_fe_storage_cmov(secp256k1_fe_storage *r, const secp256k1_fe_storage *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:95:29: warning: 'secp256k1_fe_impl_cmov' declared 'static' but never defined [-Wunused-function]
+   95 | #  define secp256k1_fe_cmov secp256k1_fe_impl_cmov
+      |                             ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:321:13: note: in expansion of macro 'secp256k1_fe_cmov'
+  321 | static void secp256k1_fe_cmov(secp256k1_fe *r, const secp256k1_fe *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:101:29: warning: 'secp256k1_fe_impl_half' declared 'static' but never defined [-Wunused-function]
+  101 | #  define secp256k1_fe_half secp256k1_fe_impl_half
+      |                             ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:329:13: note: in expansion of macro 'secp256k1_fe_half'
+  329 | static void secp256k1_fe_half(secp256k1_fe *r);
+      |             ^~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:100:35: warning: 'secp256k1_fe_impl_get_bounds' declared 'static' but never defined [-Wunused-function]
+  100 | #  define secp256k1_fe_get_bounds secp256k1_fe_impl_get_bounds
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:334:13: note: in expansion of macro 'secp256k1_fe_get_bounds'
+  334 | static void secp256k1_fe_get_bounds(secp256k1_fe *r, int m);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:103:38: warning: 'secp256k1_fe_impl_is_square_var' declared 'static' but never defined [-Wunused-function]
+  103 | #  define secp256k1_fe_is_square_var secp256k1_fe_impl_is_square_var
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:340:12: note: in expansion of macro 'secp256k1_fe_is_square_var'
+  340 | static int secp256k1_fe_is_square_var(const secp256k1_fe *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:343:13: warning: 'secp256k1_fe_verify' declared 'static' but never defined [-Wunused-function]
+  343 | static void secp256k1_fe_verify(const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:347:13: warning: 'secp256k1_fe_verify_magnitude' declared 'static' but never defined [-Wunused-function]
+  347 | static void secp256k1_fe_verify_magnitude(const secp256k1_fe *a, int m);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:56:13: warning: 'secp256k1_ge_set_xy' declared 'static' but never defined [-Wunused-function]
+   56 | static void secp256k1_ge_set_xy(secp256k1_ge *r, const secp256k1_fe *x, const secp256k1_fe *y);
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:60:12: warning: 'secp256k1_ge_set_xo_var' declared 'static' but never defined [-Wunused-function]
+   60 | static int secp256k1_ge_set_xo_var(secp256k1_ge *r, const secp256k1_fe *x, int odd);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:63:12: warning: 'secp256k1_ge_x_on_curve_var' declared 'static' but never defined [-Wunused-function]
+   63 | static int secp256k1_ge_x_on_curve_var(const secp256k1_fe *x);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:66:12: warning: 'secp256k1_ge_x_frac_on_curve_var' declared 'static' but never defined [-Wunused-function]
+   66 | static int secp256k1_ge_x_frac_on_curve_var(const secp256k1_fe *xn, const secp256k1_fe *xd);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:69:12: warning: 'secp256k1_ge_is_infinity' declared 'static' but never defined [-Wunused-function]
+   69 | static int secp256k1_ge_is_infinity(const secp256k1_ge *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:72:12: warning: 'secp256k1_ge_is_valid_var' declared 'static' but never defined [-Wunused-function]
+   72 | static int secp256k1_ge_is_valid_var(const secp256k1_ge *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:75:13: warning: 'secp256k1_ge_neg' declared 'static' but never defined [-Wunused-function]
+   75 | static void secp256k1_ge_neg(secp256k1_ge *r, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:78:13: warning: 'secp256k1_ge_set_gej' declared 'static' but never defined [-Wunused-function]
+   78 | static void secp256k1_ge_set_gej(secp256k1_ge *r, secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:81:13: warning: 'secp256k1_ge_set_gej_var' declared 'static' but never defined [-Wunused-function]
+   81 | static void secp256k1_ge_set_gej_var(secp256k1_ge *r, secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:84:13: warning: 'secp256k1_ge_set_all_gej_var' declared 'static' but never defined [-Wunused-function]
+   84 | static void secp256k1_ge_set_all_gej_var(secp256k1_ge *r, const secp256k1_gej *a, size_t len);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:103:13: warning: 'secp256k1_ge_table_set_globalz' declared 'static' but never defined [-Wunused-function]
+  103 | static void secp256k1_ge_table_set_globalz(size_t len, secp256k1_ge *a, const secp256k1_fe *zr);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:106:12: warning: 'secp256k1_ge_eq_var' declared 'static' but never defined [-Wunused-function]
+  106 | static int secp256k1_ge_eq_var(const secp256k1_ge *a, const secp256k1_ge *b);
+      |            ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:109:13: warning: 'secp256k1_ge_set_infinity' declared 'static' but never defined [-Wunused-function]
+  109 | static void secp256k1_ge_set_infinity(secp256k1_ge *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:112:13: warning: 'secp256k1_gej_set_infinity' declared 'static' but never defined [-Wunused-function]
+  112 | static void secp256k1_gej_set_infinity(secp256k1_gej *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:115:13: warning: 'secp256k1_gej_set_ge' declared 'static' but never defined [-Wunused-function]
+  115 | static void secp256k1_gej_set_ge(secp256k1_gej *r, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:118:12: warning: 'secp256k1_gej_eq_var' declared 'static' but never defined [-Wunused-function]
+  118 | static int secp256k1_gej_eq_var(const secp256k1_gej *a, const secp256k1_gej *b);
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:121:12: warning: 'secp256k1_gej_eq_ge_var' declared 'static' but never defined [-Wunused-function]
+  121 | static int secp256k1_gej_eq_ge_var(const secp256k1_gej *a, const secp256k1_ge *b);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:125:12: warning: 'secp256k1_gej_eq_x_var' declared 'static' but never defined [-Wunused-function]
+  125 | static int secp256k1_gej_eq_x_var(const secp256k1_fe *x, const secp256k1_gej *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:128:13: warning: 'secp256k1_gej_neg' declared 'static' but never defined [-Wunused-function]
+  128 | static void secp256k1_gej_neg(secp256k1_gej *r, const secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:131:12: warning: 'secp256k1_gej_is_infinity' declared 'static' but never defined [-Wunused-function]
+  131 | static int secp256k1_gej_is_infinity(const secp256k1_gej *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:134:13: warning: 'secp256k1_gej_double' declared 'static' but never defined [-Wunused-function]
+  134 | static void secp256k1_gej_double(secp256k1_gej *r, const secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:137:13: warning: 'secp256k1_gej_double_var' declared 'static' but never defined [-Wunused-function]
+  137 | static void secp256k1_gej_double_var(secp256k1_gej *r, const secp256k1_gej *a, secp256k1_fe *rzr);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:140:13: warning: 'secp256k1_gej_add_var' declared 'static' but never defined [-Wunused-function]
+  140 | static void secp256k1_gej_add_var(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_gej *b, secp256k1_fe *rzr);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:143:13: warning: 'secp256k1_gej_add_ge' declared 'static' but never defined [-Wunused-function]
+  143 | static void secp256k1_gej_add_ge(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_ge *b);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:148:13: warning: 'secp256k1_gej_add_ge_var' declared 'static' but never defined [-Wunused-function]
+  148 | static void secp256k1_gej_add_ge_var(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_ge *b, secp256k1_fe *rzr);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:151:13: warning: 'secp256k1_gej_add_zinv_var' declared 'static' but never defined [-Wunused-function]
+  151 | static void secp256k1_gej_add_zinv_var(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_ge *b, const secp256k1_fe *bzinv);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:154:13: warning: 'secp256k1_ge_mul_lambda' declared 'static' but never defined [-Wunused-function]
+  154 | static void secp256k1_ge_mul_lambda(secp256k1_ge *r, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:157:13: warning: 'secp256k1_gej_clear' declared 'static' but never defined [-Wunused-function]
+  157 | static void secp256k1_gej_clear(secp256k1_gej *r);
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:160:13: warning: 'secp256k1_ge_clear' declared 'static' but never defined [-Wunused-function]
+  160 | static void secp256k1_ge_clear(secp256k1_ge *r);
+      |             ^~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:163:13: warning: 'secp256k1_ge_to_storage' declared 'static' but never defined [-Wunused-function]
+  163 | static void secp256k1_ge_to_storage(secp256k1_ge_storage *r, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:166:13: warning: 'secp256k1_ge_from_storage' declared 'static' but never defined [-Wunused-function]
+  166 | static void secp256k1_ge_from_storage(secp256k1_ge *r, const secp256k1_ge_storage *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:169:13: warning: 'secp256k1_gej_cmov' declared 'static' but never defined [-Wunused-function]
+  169 | static void secp256k1_gej_cmov(secp256k1_gej *r, const secp256k1_gej *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:172:13: warning: 'secp256k1_ge_storage_cmov' declared 'static' but never defined [-Wunused-function]
+  172 | static void secp256k1_ge_storage_cmov(secp256k1_ge_storage *r, const secp256k1_ge_storage *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:175:13: warning: 'secp256k1_gej_rescale' declared 'static' but never defined [-Wunused-function]
+  175 | static void secp256k1_gej_rescale(secp256k1_gej *r, const secp256k1_fe *b);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:179:13: warning: 'secp256k1_ge_to_bytes' declared 'static' but never defined [-Wunused-function]
+  179 | static void secp256k1_ge_to_bytes(unsigned char *buf, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:183:13: warning: 'secp256k1_ge_from_bytes' declared 'static' but never defined [-Wunused-function]
+  183 | static void secp256k1_ge_from_bytes(secp256k1_ge *r, const unsigned char *buf);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:187:13: warning: 'secp256k1_ge_to_bytes_ext' declared 'static' but never defined [-Wunused-function]
+  187 | static void secp256k1_ge_to_bytes_ext(unsigned char *data, const secp256k1_ge *ge);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:191:13: warning: 'secp256k1_ge_from_bytes_ext' declared 'static' but never defined [-Wunused-function]
+  191 | static void secp256k1_ge_from_bytes_ext(secp256k1_ge *ge, const unsigned char *data);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:202:12: warning: 'secp256k1_ge_is_in_correct_subgroup' declared 'static' but never defined [-Wunused-function]
+  202 | static int secp256k1_ge_is_in_correct_subgroup(const secp256k1_ge* ge);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:205:13: warning: 'secp256k1_ge_verify' declared 'static' but never defined [-Wunused-function]
+  205 | static void secp256k1_ge_verify(const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:209:13: warning: 'secp256k1_gej_verify' declared 'static' but never defined [-Wunused-function]
+  209 | static void secp256k1_gej_verify(const secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult.h:11,
+                 from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/precomputed_ecmult.c:6:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:23:13: warning: 'secp256k1_scalar_clear' declared 'static' but never defined [-Wunused-function]
+   23 | static void secp256k1_scalar_clear(secp256k1_scalar *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:26:17: warning: 'secp256k1_scalar_get_bits_limb32' declared 'static' but never defined [-Wunused-function]
+   26 | static uint32_t secp256k1_scalar_get_bits_limb32(const secp256k1_scalar *a, unsigned int offset, unsigned int count);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:29:17: warning: 'secp256k1_scalar_get_bits_var' declared 'static' but never defined [-Wunused-function]
+   29 | static uint32_t secp256k1_scalar_get_bits_var(const secp256k1_scalar *a, unsigned int offset, unsigned int count);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:36:13: warning: 'secp256k1_scalar_set_b32' declared 'static' but never defined [-Wunused-function]
+   36 | static void secp256k1_scalar_set_b32(secp256k1_scalar *r, const unsigned char *bin, int *overflow);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:40:12: warning: 'secp256k1_scalar_set_b32_seckey' declared 'static' but never defined [-Wunused-function]
+   40 | static int secp256k1_scalar_set_b32_seckey(secp256k1_scalar *r, const unsigned char *bin);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:43:13: warning: 'secp256k1_scalar_set_int' declared 'static' but never defined [-Wunused-function]
+   43 | static void secp256k1_scalar_set_int(secp256k1_scalar *r, unsigned int v);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:46:13: warning: 'secp256k1_scalar_get_b32' declared 'static' but never defined [-Wunused-function]
+   46 | static void secp256k1_scalar_get_b32(unsigned char *bin, const secp256k1_scalar* a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:49:12: warning: 'secp256k1_scalar_add' declared 'static' but never defined [-Wunused-function]
+   49 | static int secp256k1_scalar_add(secp256k1_scalar *r, const secp256k1_scalar *a, const secp256k1_scalar *b);
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:52:13: warning: 'secp256k1_scalar_cadd_bit' declared 'static' but never defined [-Wunused-function]
+   52 | static void secp256k1_scalar_cadd_bit(secp256k1_scalar *r, unsigned int bit, int flag);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:55:13: warning: 'secp256k1_scalar_mul' declared 'static' but never defined [-Wunused-function]
+   55 | static void secp256k1_scalar_mul(secp256k1_scalar *r, const secp256k1_scalar *a, const secp256k1_scalar *b);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:58:13: warning: 'secp256k1_scalar_inverse' declared 'static' but never defined [-Wunused-function]
+   58 | static void secp256k1_scalar_inverse(secp256k1_scalar *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:61:13: warning: 'secp256k1_scalar_inverse_var' declared 'static' but never defined [-Wunused-function]
+   61 | static void secp256k1_scalar_inverse_var(secp256k1_scalar *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:64:13: warning: 'secp256k1_scalar_negate' declared 'static' but never defined [-Wunused-function]
+   64 | static void secp256k1_scalar_negate(secp256k1_scalar *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:67:13: warning: 'secp256k1_scalar_half' declared 'static' but never defined [-Wunused-function]
+   67 | static void secp256k1_scalar_half(secp256k1_scalar *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:70:12: warning: 'secp256k1_scalar_is_zero' declared 'static' but never defined [-Wunused-function]
+   70 | static int secp256k1_scalar_is_zero(const secp256k1_scalar *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:73:12: warning: 'secp256k1_scalar_is_one' declared 'static' but never defined [-Wunused-function]
+   73 | static int secp256k1_scalar_is_one(const secp256k1_scalar *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:76:12: warning: 'secp256k1_scalar_is_even' declared 'static' but never defined [-Wunused-function]
+   76 | static int secp256k1_scalar_is_even(const secp256k1_scalar *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:79:12: warning: 'secp256k1_scalar_is_high' declared 'static' but never defined [-Wunused-function]
+   79 | static int secp256k1_scalar_is_high(const secp256k1_scalar *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:83:12: warning: 'secp256k1_scalar_cond_negate' declared 'static' but never defined [-Wunused-function]
+   83 | static int secp256k1_scalar_cond_negate(secp256k1_scalar *a, int flag);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:86:12: warning: 'secp256k1_scalar_eq' declared 'static' but never defined [-Wunused-function]
+   86 | static int secp256k1_scalar_eq(const secp256k1_scalar *a, const secp256k1_scalar *b);
+      |            ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:89:13: warning: 'secp256k1_scalar_split_128' declared 'static' but never defined [-Wunused-function]
+   89 | static void secp256k1_scalar_split_128(secp256k1_scalar *r1, secp256k1_scalar *r2, const secp256k1_scalar *k);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:93:13: warning: 'secp256k1_scalar_split_lambda' declared 'static' but never defined [-Wunused-function]
+   93 | static void secp256k1_scalar_split_lambda(secp256k1_scalar * SECP256K1_RESTRICT r1, secp256k1_scalar * SECP256K1_RESTRICT r2, const secp256k1_scalar * SECP256K1_RESTRICT k);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:96:13: warning: 'secp256k1_scalar_mul_shift_var' declared 'static' but never defined [-Wunused-function]
+   96 | static void secp256k1_scalar_mul_shift_var(secp256k1_scalar *r, const secp256k1_scalar *a, const secp256k1_scalar *b, unsigned int shift);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:99:13: warning: 'secp256k1_scalar_cmov' declared 'static' but never defined [-Wunused-function]
+   99 | static void secp256k1_scalar_cmov(secp256k1_scalar *r, const secp256k1_scalar *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:102:13: warning: 'secp256k1_scalar_verify' declared 'static' but never defined [-Wunused-function]
+  102 | static void secp256k1_scalar_verify(const secp256k1_scalar *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult.h:12:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scratch.h:26:27: warning: 'secp256k1_scratch_create' declared 'static' but never defined [-Wunused-function]
+   26 | static secp256k1_scratch* secp256k1_scratch_create(const secp256k1_callback* error_callback, size_t max_size);
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scratch.h:28:13: warning: 'secp256k1_scratch_destroy' declared 'static' but never defined [-Wunused-function]
+   28 | static void secp256k1_scratch_destroy(const secp256k1_callback* error_callback, secp256k1_scratch* scratch);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scratch.h:32:15: warning: 'secp256k1_scratch_checkpoint' declared 'static' but never defined [-Wunused-function]
+   32 | static size_t secp256k1_scratch_checkpoint(const secp256k1_callback* error_callback, const secp256k1_scratch* scratch);
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scratch.h:36:13: warning: 'secp256k1_scratch_apply_checkpoint' declared 'static' but never defined [-Wunused-function]
+   36 | static void secp256k1_scratch_apply_checkpoint(const secp256k1_callback* error_callback, secp256k1_scratch* scratch, size_t checkpoint);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scratch.h:39:15: warning: 'secp256k1_scratch_max_allocation' declared 'static' but never defined [-Wunused-function]
+   39 | static size_t secp256k1_scratch_max_allocation(const secp256k1_callback* error_callback, const secp256k1_scratch* scratch, size_t n_objects);
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scratch.h:42:14: warning: 'secp256k1_scratch_alloc' declared 'static' but never defined [-Wunused-function]
+   42 | static void *secp256k1_scratch_alloc(const secp256k1_callback* error_callback, secp256k1_scratch* scratch, size_t n);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult.h:44:13: warning: 'secp256k1_ecmult' declared 'static' but never defined [-Wunused-function]
+   44 | static void secp256k1_ecmult(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_scalar *na, const secp256k1_scalar *ng);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult.h:59:12: warning: 'secp256k1_ecmult_multi_var' declared 'static' but never defined [-Wunused-function]
+   59 | static int secp256k1_ecmult_multi_var(const secp256k1_callback* error_callback, secp256k1_scratch *scratch, secp256k1_gej *r, const secp256k1_scalar *inp_g_sc, secp256k1_ecmult_multi_callback cb, void *cbdata, size_t n);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:10:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/util.h:34:13: warning: 'print_buf_plain' defined but not used [-Wunused-function]
+   34 | static void print_buf_plain(const unsigned char *buf, size_t len) {
+      |             ^~~~~~~~~~~~~~~
+[485/599] Linking C static library esp-idf\unity\libunity.a
+[486/599] Linking C static library esp-idf\lvgl__lvgl\liblvgl__lvgl.a
+[487/599] Building C object esp-idf/libsecp256k1/CMakeFiles/__idf_libsecp256k1.dir/libsecp256k1/src/precomputed_ecmult_gen.c.obj
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:10,
+                 from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/precomputed_ecmult_gen.c:3:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:78:34: warning: 'secp256k1_fe_impl_normalize' declared 'static' but never defined [-Wunused-function]
+   78 | #  define secp256k1_fe_normalize secp256k1_fe_impl_normalize
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:111:13: note: in expansion of macro 'secp256k1_fe_normalize'
+  111 | static void secp256k1_fe_normalize(secp256k1_fe *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:79:39: warning: 'secp256k1_fe_impl_normalize_weak' declared 'static' but never defined [-Wunused-function]
+   79 | #  define secp256k1_fe_normalize_weak secp256k1_fe_impl_normalize_weak
+      |                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:118:13: note: in expansion of macro 'secp256k1_fe_normalize_weak'
+  118 | static void secp256k1_fe_normalize_weak(secp256k1_fe *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:80:38: warning: 'secp256k1_fe_impl_normalize_var' declared 'static' but never defined [-Wunused-function]
+   80 | #  define secp256k1_fe_normalize_var secp256k1_fe_impl_normalize_var
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:124:13: note: in expansion of macro 'secp256k1_fe_normalize_var'
+  124 | static void secp256k1_fe_normalize_var(secp256k1_fe *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:81:43: warning: 'secp256k1_fe_impl_normalizes_to_zero' declared 'static' but never defined [-Wunused-function]
+   81 | #  define secp256k1_fe_normalizes_to_zero secp256k1_fe_impl_normalizes_to_zero
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:131:12: note: in expansion of macro 'secp256k1_fe_normalizes_to_zero'
+  131 | static int secp256k1_fe_normalizes_to_zero(const secp256k1_fe *r);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:82:47: warning: 'secp256k1_fe_impl_normalizes_to_zero_var' declared 'static' but never defined [-Wunused-function]
+   82 | #  define secp256k1_fe_normalizes_to_zero_var secp256k1_fe_impl_normalizes_to_zero_var
+      |                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:137:12: note: in expansion of macro 'secp256k1_fe_normalizes_to_zero_var'
+  137 | static int secp256k1_fe_normalizes_to_zero_var(const secp256k1_fe *r);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:83:32: warning: 'secp256k1_fe_impl_set_int' declared 'static' but never defined [-Wunused-function]
+   83 | #  define secp256k1_fe_set_int secp256k1_fe_impl_set_int
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:144:13: note: in expansion of macro 'secp256k1_fe_set_int'
+  144 | static void secp256k1_fe_set_int(secp256k1_fe *r, int a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:147:13: warning: 'secp256k1_fe_clear' declared 'static' but never defined [-Wunused-function]
+  147 | static void secp256k1_fe_clear(secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:84:32: warning: 'secp256k1_fe_impl_is_zero' declared 'static' but never defined [-Wunused-function]
+   84 | #  define secp256k1_fe_is_zero secp256k1_fe_impl_is_zero
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:157:12: note: in expansion of macro 'secp256k1_fe_is_zero'
+  157 | static int secp256k1_fe_is_zero(const secp256k1_fe *a);
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:85:31: warning: 'secp256k1_fe_impl_is_odd' declared 'static' but never defined [-Wunused-function]
+   85 | #  define secp256k1_fe_is_odd secp256k1_fe_impl_is_odd
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:164:12: note: in expansion of macro 'secp256k1_fe_is_odd'
+  164 | static int secp256k1_fe_is_odd(const secp256k1_fe *a);
+      |            ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:172:12: warning: 'secp256k1_fe_equal' declared 'static' but never defined [-Wunused-function]
+  172 | static int secp256k1_fe_equal(const secp256k1_fe *a, const secp256k1_fe *b);
+      |            ^~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:86:32: warning: 'secp256k1_fe_impl_cmp_var' declared 'static' but never defined [-Wunused-function]
+   86 | #  define secp256k1_fe_cmp_var secp256k1_fe_impl_cmp_var
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:180:12: note: in expansion of macro 'secp256k1_fe_cmp_var'
+  180 | static int secp256k1_fe_cmp_var(const secp256k1_fe *a, const secp256k1_fe *b);
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:87:36: warning: 'secp256k1_fe_impl_set_b32_mod' declared 'static' but never defined [-Wunused-function]
+   87 | #  define secp256k1_fe_set_b32_mod secp256k1_fe_impl_set_b32_mod
+      |                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:188:13: note: in expansion of macro 'secp256k1_fe_set_b32_mod'
+  188 | static void secp256k1_fe_set_b32_mod(secp256k1_fe *r, const unsigned char *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:88:38: warning: 'secp256k1_fe_impl_set_b32_limit' declared 'static' but never defined [-Wunused-function]
+   88 | #  define secp256k1_fe_set_b32_limit secp256k1_fe_impl_set_b32_limit
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:196:12: note: in expansion of macro 'secp256k1_fe_set_b32_limit'
+  196 | static int secp256k1_fe_set_b32_limit(secp256k1_fe *r, const unsigned char *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:89:32: warning: 'secp256k1_fe_impl_get_b32' declared 'static' but never defined [-Wunused-function]
+   89 | #  define secp256k1_fe_get_b32 secp256k1_fe_impl_get_b32
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:202:13: note: in expansion of macro 'secp256k1_fe_get_b32'
+  202 | static void secp256k1_fe_get_b32(unsigned char *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:90:41: warning: 'secp256k1_fe_impl_negate_unchecked' declared 'static' but never defined [-Wunused-function]
+   90 | #  define secp256k1_fe_negate_unchecked secp256k1_fe_impl_negate_unchecked
+      |                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:217:13: note: in expansion of macro 'secp256k1_fe_negate_unchecked'
+  217 | static void secp256k1_fe_negate_unchecked(secp256k1_fe *r, const secp256k1_fe *a, int m);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:102:32: warning: 'secp256k1_fe_impl_add_int' declared 'static' but never defined [-Wunused-function]
+  102 | #  define secp256k1_fe_add_int secp256k1_fe_impl_add_int
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:224:13: note: in expansion of macro 'secp256k1_fe_add_int'
+  224 | static void secp256k1_fe_add_int(secp256k1_fe *r, int a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:91:42: warning: 'secp256k1_fe_impl_mul_int_unchecked' declared 'static' but never defined [-Wunused-function]
+   91 | #  define secp256k1_fe_mul_int_unchecked secp256k1_fe_impl_mul_int_unchecked
+      |                                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:239:13: note: in expansion of macro 'secp256k1_fe_mul_int_unchecked'
+  239 | static void secp256k1_fe_mul_int_unchecked(secp256k1_fe *r, int a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:92:28: warning: 'secp256k1_fe_impl_add' declared 'static' but never defined [-Wunused-function]
+   92 | #  define secp256k1_fe_add secp256k1_fe_impl_add
+      |                            ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:248:13: note: in expansion of macro 'secp256k1_fe_add'
+  248 | static void secp256k1_fe_add(secp256k1_fe *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:93:28: warning: 'secp256k1_fe_impl_mul' declared 'static' but never defined [-Wunused-function]
+   93 | #  define secp256k1_fe_mul secp256k1_fe_impl_mul
+      |                            ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:258:13: note: in expansion of macro 'secp256k1_fe_mul'
+  258 | static void secp256k1_fe_mul(secp256k1_fe *r, const secp256k1_fe *a, const secp256k1_fe * SECP256K1_RESTRICT b);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:94:28: warning: 'secp256k1_fe_impl_sqr' declared 'static' but never defined [-Wunused-function]
+   94 | #  define secp256k1_fe_sqr secp256k1_fe_impl_sqr
+      |                            ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:267:13: note: in expansion of macro 'secp256k1_fe_sqr'
+  267 | static void secp256k1_fe_sqr(secp256k1_fe *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:278:12: warning: 'secp256k1_fe_sqrt' declared 'static' but never defined [-Wunused-function]
+  278 | static int secp256k1_fe_sqrt(secp256k1_fe * SECP256K1_RESTRICT r, const secp256k1_fe * SECP256K1_RESTRICT a);
+      |            ^~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:98:28: warning: 'secp256k1_fe_impl_inv' declared 'static' but never defined [-Wunused-function]
+   98 | #  define secp256k1_fe_inv secp256k1_fe_impl_inv
+      |                            ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:287:13: note: in expansion of macro 'secp256k1_fe_inv'
+  287 | static void secp256k1_fe_inv(secp256k1_fe *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:99:32: warning: 'secp256k1_fe_impl_inv_var' declared 'static' but never defined [-Wunused-function]
+   99 | #  define secp256k1_fe_inv_var secp256k1_fe_impl_inv_var
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:293:13: note: in expansion of macro 'secp256k1_fe_inv_var'
+  293 | static void secp256k1_fe_inv_var(secp256k1_fe *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:96:35: warning: 'secp256k1_fe_impl_to_storage' declared 'static' but never defined [-Wunused-function]
+   96 | #  define secp256k1_fe_to_storage secp256k1_fe_impl_to_storage
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:300:13: note: in expansion of macro 'secp256k1_fe_to_storage'
+  300 | static void secp256k1_fe_to_storage(secp256k1_fe_storage *r, const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:97:37: warning: 'secp256k1_fe_impl_from_storage' declared 'static' but never defined [-Wunused-function]
+   97 | #  define secp256k1_fe_from_storage secp256k1_fe_impl_from_storage
+      |                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:308:13: note: in expansion of macro 'secp256k1_fe_from_storage'
+  308 | static void secp256k1_fe_from_storage(secp256k1_fe *r, const secp256k1_fe_storage *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:311:13: warning: 'secp256k1_fe_storage_cmov' declared 'static' but never defined [-Wunused-function]
+  311 | static void secp256k1_fe_storage_cmov(secp256k1_fe_storage *r, const secp256k1_fe_storage *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:95:29: warning: 'secp256k1_fe_impl_cmov' declared 'static' but never defined [-Wunused-function]
+   95 | #  define secp256k1_fe_cmov secp256k1_fe_impl_cmov
+      |                             ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:321:13: note: in expansion of macro 'secp256k1_fe_cmov'
+  321 | static void secp256k1_fe_cmov(secp256k1_fe *r, const secp256k1_fe *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:101:29: warning: 'secp256k1_fe_impl_half' declared 'static' but never defined [-Wunused-function]
+  101 | #  define secp256k1_fe_half secp256k1_fe_impl_half
+      |                             ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:329:13: note: in expansion of macro 'secp256k1_fe_half'
+  329 | static void secp256k1_fe_half(secp256k1_fe *r);
+      |             ^~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:100:35: warning: 'secp256k1_fe_impl_get_bounds' declared 'static' but never defined [-Wunused-function]
+  100 | #  define secp256k1_fe_get_bounds secp256k1_fe_impl_get_bounds
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:334:13: note: in expansion of macro 'secp256k1_fe_get_bounds'
+  334 | static void secp256k1_fe_get_bounds(secp256k1_fe *r, int m);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:103:38: warning: 'secp256k1_fe_impl_is_square_var' declared 'static' but never defined [-Wunused-function]
+  103 | #  define secp256k1_fe_is_square_var secp256k1_fe_impl_is_square_var
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:340:12: note: in expansion of macro 'secp256k1_fe_is_square_var'
+  340 | static int secp256k1_fe_is_square_var(const secp256k1_fe *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:343:13: warning: 'secp256k1_fe_verify' declared 'static' but never defined [-Wunused-function]
+  343 | static void secp256k1_fe_verify(const secp256k1_fe *a);
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:347:13: warning: 'secp256k1_fe_verify_magnitude' declared 'static' but never defined [-Wunused-function]
+  347 | static void secp256k1_fe_verify_magnitude(const secp256k1_fe *a, int m);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:56:13: warning: 'secp256k1_ge_set_xy' declared 'static' but never defined [-Wunused-function]
+   56 | static void secp256k1_ge_set_xy(secp256k1_ge *r, const secp256k1_fe *x, const secp256k1_fe *y);
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:60:12: warning: 'secp256k1_ge_set_xo_var' declared 'static' but never defined [-Wunused-function]
+   60 | static int secp256k1_ge_set_xo_var(secp256k1_ge *r, const secp256k1_fe *x, int odd);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:63:12: warning: 'secp256k1_ge_x_on_curve_var' declared 'static' but never defined [-Wunused-function]
+   63 | static int secp256k1_ge_x_on_curve_var(const secp256k1_fe *x);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:66:12: warning: 'secp256k1_ge_x_frac_on_curve_var' declared 'static' but never defined [-Wunused-function]
+   66 | static int secp256k1_ge_x_frac_on_curve_var(const secp256k1_fe *xn, const secp256k1_fe *xd);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:69:12: warning: 'secp256k1_ge_is_infinity' declared 'static' but never defined [-Wunused-function]
+   69 | static int secp256k1_ge_is_infinity(const secp256k1_ge *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:72:12: warning: 'secp256k1_ge_is_valid_var' declared 'static' but never defined [-Wunused-function]
+   72 | static int secp256k1_ge_is_valid_var(const secp256k1_ge *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:75:13: warning: 'secp256k1_ge_neg' declared 'static' but never defined [-Wunused-function]
+   75 | static void secp256k1_ge_neg(secp256k1_ge *r, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:78:13: warning: 'secp256k1_ge_set_gej' declared 'static' but never defined [-Wunused-function]
+   78 | static void secp256k1_ge_set_gej(secp256k1_ge *r, secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:81:13: warning: 'secp256k1_ge_set_gej_var' declared 'static' but never defined [-Wunused-function]
+   81 | static void secp256k1_ge_set_gej_var(secp256k1_ge *r, secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:84:13: warning: 'secp256k1_ge_set_all_gej_var' declared 'static' but never defined [-Wunused-function]
+   84 | static void secp256k1_ge_set_all_gej_var(secp256k1_ge *r, const secp256k1_gej *a, size_t len);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:103:13: warning: 'secp256k1_ge_table_set_globalz' declared 'static' but never defined [-Wunused-function]
+  103 | static void secp256k1_ge_table_set_globalz(size_t len, secp256k1_ge *a, const secp256k1_fe *zr);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:106:12: warning: 'secp256k1_ge_eq_var' declared 'static' but never defined [-Wunused-function]
+  106 | static int secp256k1_ge_eq_var(const secp256k1_ge *a, const secp256k1_ge *b);
+      |            ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:109:13: warning: 'secp256k1_ge_set_infinity' declared 'static' but never defined [-Wunused-function]
+  109 | static void secp256k1_ge_set_infinity(secp256k1_ge *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:112:13: warning: 'secp256k1_gej_set_infinity' declared 'static' but never defined [-Wunused-function]
+  112 | static void secp256k1_gej_set_infinity(secp256k1_gej *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:115:13: warning: 'secp256k1_gej_set_ge' declared 'static' but never defined [-Wunused-function]
+  115 | static void secp256k1_gej_set_ge(secp256k1_gej *r, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:118:12: warning: 'secp256k1_gej_eq_var' declared 'static' but never defined [-Wunused-function]
+  118 | static int secp256k1_gej_eq_var(const secp256k1_gej *a, const secp256k1_gej *b);
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:121:12: warning: 'secp256k1_gej_eq_ge_var' declared 'static' but never defined [-Wunused-function]
+  121 | static int secp256k1_gej_eq_ge_var(const secp256k1_gej *a, const secp256k1_ge *b);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:125:12: warning: 'secp256k1_gej_eq_x_var' declared 'static' but never defined [-Wunused-function]
+  125 | static int secp256k1_gej_eq_x_var(const secp256k1_fe *x, const secp256k1_gej *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:128:13: warning: 'secp256k1_gej_neg' declared 'static' but never defined [-Wunused-function]
+  128 | static void secp256k1_gej_neg(secp256k1_gej *r, const secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:131:12: warning: 'secp256k1_gej_is_infinity' declared 'static' but never defined [-Wunused-function]
+  131 | static int secp256k1_gej_is_infinity(const secp256k1_gej *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:134:13: warning: 'secp256k1_gej_double' declared 'static' but never defined [-Wunused-function]
+  134 | static void secp256k1_gej_double(secp256k1_gej *r, const secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:137:13: warning: 'secp256k1_gej_double_var' declared 'static' but never defined [-Wunused-function]
+  137 | static void secp256k1_gej_double_var(secp256k1_gej *r, const secp256k1_gej *a, secp256k1_fe *rzr);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:140:13: warning: 'secp256k1_gej_add_var' declared 'static' but never defined [-Wunused-function]
+  140 | static void secp256k1_gej_add_var(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_gej *b, secp256k1_fe *rzr);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:143:13: warning: 'secp256k1_gej_add_ge' declared 'static' but never defined [-Wunused-function]
+  143 | static void secp256k1_gej_add_ge(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_ge *b);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:148:13: warning: 'secp256k1_gej_add_ge_var' declared 'static' but never defined [-Wunused-function]
+  148 | static void secp256k1_gej_add_ge_var(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_ge *b, secp256k1_fe *rzr);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:151:13: warning: 'secp256k1_gej_add_zinv_var' declared 'static' but never defined [-Wunused-function]
+  151 | static void secp256k1_gej_add_zinv_var(secp256k1_gej *r, const secp256k1_gej *a, const secp256k1_ge *b, const secp256k1_fe *bzinv);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:154:13: warning: 'secp256k1_ge_mul_lambda' declared 'static' but never defined [-Wunused-function]
+  154 | static void secp256k1_ge_mul_lambda(secp256k1_ge *r, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:157:13: warning: 'secp256k1_gej_clear' declared 'static' but never defined [-Wunused-function]
+  157 | static void secp256k1_gej_clear(secp256k1_gej *r);
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:160:13: warning: 'secp256k1_ge_clear' declared 'static' but never defined [-Wunused-function]
+  160 | static void secp256k1_ge_clear(secp256k1_ge *r);
+      |             ^~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:163:13: warning: 'secp256k1_ge_to_storage' declared 'static' but never defined [-Wunused-function]
+  163 | static void secp256k1_ge_to_storage(secp256k1_ge_storage *r, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:166:13: warning: 'secp256k1_ge_from_storage' declared 'static' but never defined [-Wunused-function]
+  166 | static void secp256k1_ge_from_storage(secp256k1_ge *r, const secp256k1_ge_storage *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:169:13: warning: 'secp256k1_gej_cmov' declared 'static' but never defined [-Wunused-function]
+  169 | static void secp256k1_gej_cmov(secp256k1_gej *r, const secp256k1_gej *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:172:13: warning: 'secp256k1_ge_storage_cmov' declared 'static' but never defined [-Wunused-function]
+  172 | static void secp256k1_ge_storage_cmov(secp256k1_ge_storage *r, const secp256k1_ge_storage *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:175:13: warning: 'secp256k1_gej_rescale' declared 'static' but never defined [-Wunused-function]
+  175 | static void secp256k1_gej_rescale(secp256k1_gej *r, const secp256k1_fe *b);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:179:13: warning: 'secp256k1_ge_to_bytes' declared 'static' but never defined [-Wunused-function]
+  179 | static void secp256k1_ge_to_bytes(unsigned char *buf, const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:183:13: warning: 'secp256k1_ge_from_bytes' declared 'static' but never defined [-Wunused-function]
+  183 | static void secp256k1_ge_from_bytes(secp256k1_ge *r, const unsigned char *buf);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:187:13: warning: 'secp256k1_ge_to_bytes_ext' declared 'static' but never defined [-Wunused-function]
+  187 | static void secp256k1_ge_to_bytes_ext(unsigned char *data, const secp256k1_ge *ge);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:191:13: warning: 'secp256k1_ge_from_bytes_ext' declared 'static' but never defined [-Wunused-function]
+  191 | static void secp256k1_ge_from_bytes_ext(secp256k1_ge *ge, const unsigned char *data);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:202:12: warning: 'secp256k1_ge_is_in_correct_subgroup' declared 'static' but never defined [-Wunused-function]
+  202 | static int secp256k1_ge_is_in_correct_subgroup(const secp256k1_ge* ge);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:205:13: warning: 'secp256k1_ge_verify' declared 'static' but never defined [-Wunused-function]
+  205 | static void secp256k1_ge_verify(const secp256k1_ge *a);
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group.h:209:13: warning: 'secp256k1_gej_verify' declared 'static' but never defined [-Wunused-function]
+  209 | static void secp256k1_gej_verify(const secp256k1_gej *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_gen.h:10,
+                 from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/precomputed_ecmult_gen.c:4:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:23:13: warning: 'secp256k1_scalar_clear' declared 'static' but never defined [-Wunused-function]
+   23 | static void secp256k1_scalar_clear(secp256k1_scalar *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:26:17: warning: 'secp256k1_scalar_get_bits_limb32' declared 'static' but never defined [-Wunused-function]
+   26 | static uint32_t secp256k1_scalar_get_bits_limb32(const secp256k1_scalar *a, unsigned int offset, unsigned int count);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:29:17: warning: 'secp256k1_scalar_get_bits_var' declared 'static' but never defined [-Wunused-function]
+   29 | static uint32_t secp256k1_scalar_get_bits_var(const secp256k1_scalar *a, unsigned int offset, unsigned int count);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:36:13: warning: 'secp256k1_scalar_set_b32' declared 'static' but never defined [-Wunused-function]
+   36 | static void secp256k1_scalar_set_b32(secp256k1_scalar *r, const unsigned char *bin, int *overflow);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:40:12: warning: 'secp256k1_scalar_set_b32_seckey' declared 'static' but never defined [-Wunused-function]
+   40 | static int secp256k1_scalar_set_b32_seckey(secp256k1_scalar *r, const unsigned char *bin);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:43:13: warning: 'secp256k1_scalar_set_int' declared 'static' but never defined [-Wunused-function]
+   43 | static void secp256k1_scalar_set_int(secp256k1_scalar *r, unsigned int v);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:46:13: warning: 'secp256k1_scalar_get_b32' declared 'static' but never defined [-Wunused-function]
+   46 | static void secp256k1_scalar_get_b32(unsigned char *bin, const secp256k1_scalar* a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:49:12: warning: 'secp256k1_scalar_add' declared 'static' but never defined [-Wunused-function]
+   49 | static int secp256k1_scalar_add(secp256k1_scalar *r, const secp256k1_scalar *a, const secp256k1_scalar *b);
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:52:13: warning: 'secp256k1_scalar_cadd_bit' declared 'static' but never defined [-Wunused-function]
+   52 | static void secp256k1_scalar_cadd_bit(secp256k1_scalar *r, unsigned int bit, int flag);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:55:13: warning: 'secp256k1_scalar_mul' declared 'static' but never defined [-Wunused-function]
+   55 | static void secp256k1_scalar_mul(secp256k1_scalar *r, const secp256k1_scalar *a, const secp256k1_scalar *b);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:58:13: warning: 'secp256k1_scalar_inverse' declared 'static' but never defined [-Wunused-function]
+   58 | static void secp256k1_scalar_inverse(secp256k1_scalar *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:61:13: warning: 'secp256k1_scalar_inverse_var' declared 'static' but never defined [-Wunused-function]
+   61 | static void secp256k1_scalar_inverse_var(secp256k1_scalar *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:64:13: warning: 'secp256k1_scalar_negate' declared 'static' but never defined [-Wunused-function]
+   64 | static void secp256k1_scalar_negate(secp256k1_scalar *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:67:13: warning: 'secp256k1_scalar_half' declared 'static' but never defined [-Wunused-function]
+   67 | static void secp256k1_scalar_half(secp256k1_scalar *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:70:12: warning: 'secp256k1_scalar_is_zero' declared 'static' but never defined [-Wunused-function]
+   70 | static int secp256k1_scalar_is_zero(const secp256k1_scalar *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:73:12: warning: 'secp256k1_scalar_is_one' declared 'static' but never defined [-Wunused-function]
+   73 | static int secp256k1_scalar_is_one(const secp256k1_scalar *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:76:12: warning: 'secp256k1_scalar_is_even' declared 'static' but never defined [-Wunused-function]
+   76 | static int secp256k1_scalar_is_even(const secp256k1_scalar *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:79:12: warning: 'secp256k1_scalar_is_high' declared 'static' but never defined [-Wunused-function]
+   79 | static int secp256k1_scalar_is_high(const secp256k1_scalar *a);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:83:12: warning: 'secp256k1_scalar_cond_negate' declared 'static' but never defined [-Wunused-function]
+   83 | static int secp256k1_scalar_cond_negate(secp256k1_scalar *a, int flag);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:86:12: warning: 'secp256k1_scalar_eq' declared 'static' but never defined [-Wunused-function]
+   86 | static int secp256k1_scalar_eq(const secp256k1_scalar *a, const secp256k1_scalar *b);
+      |            ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:89:13: warning: 'secp256k1_scalar_split_128' declared 'static' but never defined [-Wunused-function]
+   89 | static void secp256k1_scalar_split_128(secp256k1_scalar *r1, secp256k1_scalar *r2, const secp256k1_scalar *k);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:93:13: warning: 'secp256k1_scalar_split_lambda' declared 'static' but never defined [-Wunused-function]
+   93 | static void secp256k1_scalar_split_lambda(secp256k1_scalar * SECP256K1_RESTRICT r1, secp256k1_scalar * SECP256K1_RESTRICT r2, const secp256k1_scalar * SECP256K1_RESTRICT k);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:96:13: warning: 'secp256k1_scalar_mul_shift_var' declared 'static' but never defined [-Wunused-function]
+   96 | static void secp256k1_scalar_mul_shift_var(secp256k1_scalar *r, const secp256k1_scalar *a, const secp256k1_scalar *b, unsigned int shift);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:99:13: warning: 'secp256k1_scalar_cmov' declared 'static' but never defined [-Wunused-function]
+   99 | static void secp256k1_scalar_cmov(secp256k1_scalar *r, const secp256k1_scalar *a, int flag);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/scalar.h:102:13: warning: 'secp256k1_scalar_verify' declared 'static' but never defined [-Wunused-function]
+  102 | static void secp256k1_scalar_verify(const secp256k1_scalar *r);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_gen.h:135:13: warning: 'secp256k1_ecmult_gen_context_build' declared 'static' but never defined [-Wunused-function]
+  135 | static void secp256k1_ecmult_gen_context_build(secp256k1_ecmult_gen_context* ctx);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_gen.h:136:13: warning: 'secp256k1_ecmult_gen_context_clear' declared 'static' but never defined [-Wunused-function]
+  136 | static void secp256k1_ecmult_gen_context_clear(secp256k1_ecmult_gen_context* ctx);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_gen.h:139:13: warning: 'secp256k1_ecmult_gen' declared 'static' but never defined [-Wunused-function]
+  139 | static void secp256k1_ecmult_gen(const secp256k1_ecmult_gen_context* ctx, secp256k1_gej *r, const secp256k1_scalar *a);
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_gen.h:141:13: warning: 'secp256k1_ecmult_gen_blind' declared 'static' but never defined [-Wunused-function]
+  141 | static void secp256k1_ecmult_gen_blind(secp256k1_ecmult_gen_context *ctx, const unsigned char *seed32);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field.h:10:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/util.h:34:13: warning: 'print_buf_plain' defined but not used [-Wunused-function]
+   34 | static void print_buf_plain(const unsigned char *buf, size_t len) {
+      |             ^~~~~~~~~~~~~~~
+[488/599] Building C object esp-idf/rust_core/CMakeFiles/__idf_rust_core.dir/ws_log.c.obj
+[489/599] Building C object esp-idf/rust_core/CMakeFiles/__idf_rust_core.dir/posix_stubs.c.obj
+[490/599] Building C object esp-idf/cmock/CMakeFiles/__idf_cmock.dir/CMock/src/cmock.c.obj
+[491/599] Building C object esp-idf/app_trace/CMakeFiles/__idf_app_trace.dir/app_trace_util.c.obj
+[492/599] Building C object esp-idf/esp_driver_cam/CMakeFiles/__idf_esp_driver_cam.dir/esp_cam_ctlr.c.obj
+[493/599] Linking C static library esp-idf\esp_https_server\libesp_https_server.a
+[494/599] Building C object esp-idf/app_trace/CMakeFiles/__idf_app_trace.dir/host_file_io.c.obj
+[495/599] Building C object esp-idf/rust_core/CMakeFiles/__idf_rust_core.dir/wifi_sta.c.obj
+[496/599] Building C object esp-idf/app_trace/CMakeFiles/__idf_app_trace.dir/app_trace.c.obj
+[497/599] Building C object esp-idf/app_trace/CMakeFiles/__idf_app_trace.dir/port/port_uart.c.obj
+[498/599] Building C object esp-idf/esp_driver_cam/CMakeFiles/__idf_esp_driver_cam.dir/dvp_share_ctrl.c.obj
+[499/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_init.c.obj
+[500/599] Building C object esp-idf/esp_hid/CMakeFiles/__idf_esp_hid.dir/src/esp_hid_common.c.obj
+[501/599] Building C object esp-idf/esp_hid/CMakeFiles/__idf_esp_hid.dir/src/esp_hidd.c.obj
+[502/599] Building C object esp-idf/libsecp256k1/CMakeFiles/__idf_libsecp256k1.dir/libsecp256k1/src/secp256k1.c.obj
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/secp256k1.c:228:13: warning: 'secp256k1_scratch_space_destroy' defined but not used [-Wunused-function]
+  228 | static void secp256k1_scratch_space_destroy(const secp256k1_context *ctx, secp256k1_scratch_space* scratch) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/secp256k1.c:223:33: warning: 'secp256k1_scratch_space_create' defined but not used [-Wunused-function]
+  223 | static secp256k1_scratch_space* secp256k1_scratch_space_create(const secp256k1_context* ctx, size_t max_size) {
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_gen_impl.h:14,
+                 from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/secp256k1.c:32:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/hash_impl.h:218:13: warning: 'secp256k1_hmac_sha256_clear' defined but not used [-Wunused-function]
+  218 | static void secp256k1_hmac_sha256_clear(secp256k1_hmac_sha256 *hash) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/secp256k1.c:30:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_impl.h:807:12: warning: 'secp256k1_ecmult_multi_var' defined but not used [-Wunused-function]
+  807 | static int secp256k1_ecmult_multi_var(const secp256k1_callback* error_callback, secp256k1_scratch *scratch, secp256k1_gej *r, const secp256k1_scalar *inp_g_sc, secp256k1_ecmult_multi_callback cb, void *cbdata, size_t n) {
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_impl.h:718:12: warning: 'secp256k1_ecmult_pippenger_batch_single' defined but not used [-Wunused-function]
+  718 | static int secp256k1_ecmult_pippenger_batch_single(const secp256k1_callback* error_callback, secp256k1_scratch *scratch, secp256k1_gej *r, const secp256k1_scalar *inp_g_sc, secp256k1_ecmult_multi_callback cb, void *cbdata, size_t n) {
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_impl.h:648:15: warning: 'secp256k1_pippenger_scratch_size' defined but not used [-Wunused-function]
+  648 | static size_t secp256k1_pippenger_scratch_size(size_t n_points, int bucket_window) {
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/ecmult_impl.h:406:12: warning: 'secp256k1_ecmult_strauss_batch_single' defined but not used [-Wunused-function]
+  406 | static int secp256k1_ecmult_strauss_batch_single(const secp256k1_callback* error_callback, secp256k1_scratch *scratch, secp256k1_gej *r, const secp256k1_scalar *inp_g_sc, secp256k1_ecmult_multi_callback cb, void *cbdata, size_t n) {
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/secp256k1.c:29:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group_impl.h:965:13: warning: 'secp256k1_ge_from_bytes_ext' defined but not used [-Wunused-function]
+  965 | static void secp256k1_ge_from_bytes_ext(secp256k1_ge *ge, const unsigned char *data) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group_impl.h:957:13: warning: 'secp256k1_ge_to_bytes_ext' defined but not used [-Wunused-function]
+  957 | static void secp256k1_ge_to_bytes_ext(unsigned char *data, const secp256k1_ge *ge) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group_impl.h:360:12: warning: 'secp256k1_ge_eq_var' defined but not used [-Wunused-function]
+  360 | static int secp256k1_ge_eq_var(const secp256k1_ge *a, const secp256k1_ge *b) {
+      |            ^~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group_impl.h:350:12: warning: 'secp256k1_gej_eq_ge_var' defined but not used [-Wunused-function]
+  350 | static int secp256k1_gej_eq_ge_var(const secp256k1_gej *a, const secp256k1_ge *b) {
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group_impl.h:340:12: warning: 'secp256k1_gej_eq_var' defined but not used [-Wunused-function]
+  340 | static int secp256k1_gej_eq_var(const secp256k1_gej *a, const secp256k1_gej *b) {
+      |            ^~~~~~~~~~~~~~~~~~~~
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/group_impl.h:198:13: warning: 'secp256k1_ge_set_all_gej_var' defined but not used [-Wunused-function]
+  198 | static void secp256k1_ge_set_all_gej_var(secp256k1_ge *r, const secp256k1_gej *a, size_t len) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field_impl.h:16,
+                 from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/secp256k1.c:27:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/field_10x26_impl.h:40:13: warning: 'secp256k1_fe_impl_get_bounds' defined but not used [-Wunused-function]
+   40 | static void secp256k1_fe_impl_get_bounds(secp256k1_fe *r, int m) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/secp256k1.c:23:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/assumptions.h:27:13: warning: 'secp256k1_assumption_checker' defined but not used [-Wunused-function]
+   27 | static void secp256k1_assumption_checker(void) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/assumptions.h:12:
+C:/mn/nerd-os-rs-2.0.0/components/libsecp256k1/libsecp256k1/src/util.h:34:13: warning: 'print_buf_plain' defined but not used [-Wunused-function]
+   34 | static void print_buf_plain(const unsigned char *buf, size_t len) {
+      |             ^~~~~~~~~~~~~~~
+[503/599] Building C object esp-idf/esp_hid/CMakeFiles/__idf_esp_hid.dir/src/esp_hidh.c.obj
+[504/599] Building C object esp-idf/protocomm/CMakeFiles/__idf_protocomm.dir/src/crypto/srp6a/esp_srp_mpi.c.obj
+[505/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_sha.c.obj
+[506/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_crc.c.obj
+[507/599] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/proto-c/esp_local_ctrl.pb-c.c.obj
+[508/599] Linking C static library esp-idf\protocomm\libprotocomm.a
+[509/599] Linking C static library esp-idf\wear_levelling\libwear_levelling.a
+[510/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_common.c.obj
+[511/599] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl_transport_httpd.c.obj
+[512/599] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl_handler.c.obj
+[513/599] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl.c.obj
+[514/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_elf.c.obj
+[515/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_binary.c.obj
+[516/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_uart.c.obj
+[517/599] Linking C static library esp-idf\json\libjson.a
+[518/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_flash.c.obj
+[519/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_rawflash.c.obj
+[520/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_wl.c.obj
+[521/599] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/port/xtensa/core_dump_port.c.obj
+[522/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio.c.obj
+[523/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/src/ffunicode.c.obj
+[524/599] Building C object esp-idf/rust_core/CMakeFiles/__idf_rust_core.dir/layout_check.c.obj
+In file included from C:/mn/nerd-os-rs-2.0.0/components/rust_core/layout_check.c:10:
+C:/esp/v5.3.6/esp-idf/components/driver/deprecated/driver/adc.h:19:2: warning: #warning "legacy adc driver is deprecated, please migrate to use esp_adc/adc_oneshot.h and esp_adc/adc_continuous.h for oneshot mode and continuous mode drivers respectively" [-Wcpp]
+   19 | #warning "legacy adc driver is deprecated, please migrate to use esp_adc/adc_oneshot.h and esp_adc/adc_continuous.h for oneshot mode and continuous mode drivers respectively"
+      |  ^~~~~~~
+In file included from C:/mn/nerd-os-rs-2.0.0/components/rust_core/layout_check.c:13:
+C:/esp/v5.3.6/esp-idf/components/esp_adc/deprecated/include/esp_adc_cal.h:17:2: warning: #warning "legacy adc calibration driver is deprecated, please migrate to use esp_adc/adc_cali.h and esp_adc/adc_cali_scheme.h" [-Wcpp]
+   17 | #warning "legacy adc calibration driver is deprecated, please migrate to use esp_adc/adc_cali.h and esp_adc/adc_cali_scheme.h"
+      |  ^~~~~~~
+[525/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/src/ff.c.obj
+[526/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_sdmmc.c.obj
+[527/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/port/freertos/ffsystem.c.obj
+[528/599] Building C object esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_access.c.obj
+[529/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_spiflash.c.obj
+[530/599] Building C object esp-idf/nvs_sec_provider/CMakeFiles/__idf_nvs_sec_provider.dir/nvs_sec_provider.c.obj
+[531/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat.c.obj
+[532/599] Building C object esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/mqtt_msg.c.obj
+[533/599] Building C object esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_masks.c.obj
+[534/599] Building C object esp-idf/perfmon/CMakeFiles/__idf_perfmon.dir/xtensa_perfmon_apis.c.obj
+[535/599] Building C object esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/mqtt_outbox.c.obj
+[536/599] Building C object esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/platform_esp32_idf.c.obj
+[537/599] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_sdmmc.c.obj
+[538/599] Building C object esp-idf/touch_element/CMakeFiles/__idf_touch_element.dir/touch_element.c.obj
+[539/599] Building C object esp-idf/touch_element/CMakeFiles/__idf_touch_element.dir/touch_button.c.obj
+[540/599] Building C object esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/mqtt_client.c.obj
+[541/599] Building C object esp-idf/touch_element/CMakeFiles/__idf_touch_element.dir/touch_slider.c.obj
+[542/599] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/usb_private.c.obj
+[543/599] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/usb_host.c.obj
+[544/599] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/enum.c.obj
+[545/599] Building C object esp-idf/touch_element/CMakeFiles/__idf_touch_element.dir/touch_matrix.c.obj
+[546/599] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/hub.c.obj
+[547/599] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/hcd_dwc.c.obj
+[548/599] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/usb_helpers.c.obj
+[549/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_config.c.obj
+[550/599] Linking C static library esp-idf\rust_core\librust_core.a
+[551/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_config.pb-c.c.obj
+[552/599] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/usbh.c.obj
+[553/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_scan.pb-c.c.obj
+[554/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_ctrl.pb-c.c.obj
+[555/599] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/usb_phy.c.obj
+[556/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_ctrl.c.obj
+[557/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/handlers.c.obj
+[558/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_constants.pb-c.c.obj
+[559/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/scheme_console.c.obj
+[560/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_scan.c.obj
+[561/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_font_DigitalNumbers16.c.obj
+[562/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_font_DigitalNumbers28.c.obj
+[563/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_font_OpenSansBold13.c.obj
+[564/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_img_safe_png.c.obj
+[565/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_font_OpenSansBold14.c.obj
+[566/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/scheme_softap.c.obj
+[567/599] Linking C static library esp-idf\libsecp256k1\liblibsecp256k1.a
+[568/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_font_OpenSansBold24.c.obj
+[569/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_font_OpenSansBold45.c.obj
+[570/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_font_vt323_21.c.obj
+[571/599] Linking C static library esp-idf\app_trace\libapp_trace.a
+[572/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_font_vt323_35.c.obj
+[573/599] Linking C static library esp-idf\cmock\libcmock.a
+[574/599] Linking C static library esp-idf\esp_driver_cam\libesp_driver_cam.a
+[575/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_img_eth_png.c.obj
+[576/599] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/manager.c.obj
+[577/599] Linking C static library esp-idf\esp_hid\libesp_hid.a
+[578/599] Linking C static library esp-idf\esp_local_ctrl\libesp_local_ctrl.a
+[579/599] Linking C static library esp-idf\espcoredump\libespcoredump.a
+[580/599] Linking C static library esp-idf\mqtt\libmqtt.a
+[581/599] Linking C static library esp-idf\nvs_sec_provider\libnvs_sec_provider.a
+[582/599] Linking C static library esp-idf\fatfs\libfatfs.a
+[583/599] Linking C static library esp-idf\perfmon\libperfmon.a
+[584/599] Linking C static library esp-idf\touch_element\libtouch_element.a
+[585/599] Linking C static library esp-idf\usb\libusb.a
+[586/599] Linking C static library esp-idf\wifi_provisioning\libwifi_provisioning.a
+[587/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_img_can_png.c.obj
+[588/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_img_found_block_png.c.obj
+[589/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/ui_img_wifi_png.c.obj
+[590/599] Performing build step for 'bootloader'
+[1/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj
+[2/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj
+[3/114] Building ASM object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj
+[4/114] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/log_buffers.c.obj
+[5/114] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/log.c.obj
+[6/114] Building C object esp-idf/log/CMakeFiles/__idf_log.dir/log_noos.c.obj
+[7/114] Building ASM object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_writeback_esp32s3.S.obj
+[8/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj
+[9/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj
+[10/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj
+[11/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_systimer.c.obj
+[12/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_uart.c.obj
+[13/114] Linking C static library esp-idf\log\liblog.a
+[14/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_esp32s2_esp32s3.c.obj
+[15/114] Building C object esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_wdt.c.obj
+[16/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/esp_cpu_intr.c.obj
+[17/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/cpu_region_protect.c.obj
+[18/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj
+[19/114] Building C object esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj
+[20/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj
+[21/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/chip_info.c.obj
+[22/114] Building C object esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj
+[23/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_sleep.c.obj
+[24/114] Linking C static library esp-idf\esp_rom\libesp_rom.a
+[25/114] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_table.c.obj
+[26/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_clk_init.c.obj
+[27/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_clk.c.obj
+[28/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_init.c.obj
+[29/114] Building C object esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_time.c.obj
+[30/114] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_fields.c.obj
+[31/114] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_rtc_calib.c.obj
+[32/114] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_utility.c.obj
+[33/114] Linking C static library esp-idf\esp_common\libesp_common.a
+[34/114] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj
+[35/114] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj
+[36/114] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj
+[37/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj
+[38/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj
+[39/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj
+[40/114] Building C object esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/with_key_purposes/esp_efuse_api_key.c.obj
+[41/114] Linking C static library esp-idf\esp_hw_support\libesp_hw_support.a
+[42/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj
+[43/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj
+[44/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32s3.c.obj
+[45/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj
+[46/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj
+[47/114] Linking C static library esp-idf\esp_system\libesp_system.a
+[48/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj
+[49/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj
+[50/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_loader.c.obj
+[51/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_sha.c.obj
+[52/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console_loader.c.obj
+[53/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj
+[54/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_soc.c.obj
+[55/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console.c.obj
+[56/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32s3.c.obj
+[57/114] Linking C static library esp-idf\efuse\libefuse.a
+[58/114] Building C object esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj
+[59/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_init.c.obj
+[60/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_panic.c.obj
+[61/114] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj
+[62/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj
+[63/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj
+[64/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj
+[65/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj
+[66/114] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj
+[67/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_esp32s3.c.obj
+[68/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/interrupts.c.obj
+[69/114] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj
+[70/114] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32s3/efuse_hal.c.obj
+[71/114] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj
+[72/114] Building C object esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj
+[73/114] Building C object esp-idf/hal/CMakeFiles/__idf_hal.dir/cache_hal.c.obj
+[74/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/gpio_periph.c.obj
+[75/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/adc_periph.c.obj
+[76/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/uart_periph.c.obj
+[77/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/pcnt_periph.c.obj
+[78/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/dedic_gpio_periph.c.obj
+[79/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/sdm_periph.c.obj
+[80/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/gdma_periph.c.obj
+[81/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/rmt_periph.c.obj
+[82/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/ledc_periph.c.obj
+[83/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/spi_periph.c.obj
+[84/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/temperature_sensor_periph.c.obj
+[85/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/i2s_periph.c.obj
+[86/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/lcd_periph.c.obj
+[87/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/i2c_periph.c.obj
+[88/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/touch_sensor_periph.c.obj
+[89/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/timer_periph.c.obj
+[90/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/twai_periph.c.obj
+[91/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/mpi_periph.c.obj
+[92/114] Generating project_elf_src_esp32s3.c
+[93/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/sdmmc_periph.c.obj
+[94/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/usb_dwc_periph.c.obj
+[95/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/mcpwm_periph.c.obj
+[96/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/wdt_periph.c.obj
+[97/114] Building C object esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj
+[98/114] Building C object esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/rtc_io_periph.c.obj
+[99/114] Building C object CMakeFiles/bootloader.elf.dir/project_elf_src_esp32s3.c.obj
+[100/114] Building C object esp-idf/micro-ecc/CMakeFiles/__idf_micro-ecc.dir/uECC_verify_antifault.c.obj
+[101/114] Building C object esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj
+[102/114] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/bootloader_start.c.obj
+[103/114] Building C object esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj
+[104/114] Linking C static library esp-idf\bootloader_support\libbootloader_support.a
+[105/114] Linking C static library esp-idf\esp_bootloader_format\libesp_bootloader_format.a
+[106/114] Linking C static library esp-idf\spi_flash\libspi_flash.a
+[107/114] Linking C static library esp-idf\hal\libhal.a
+[108/114] Linking C static library esp-idf\micro-ecc\libmicro-ecc.a
+[109/114] Linking C static library esp-idf\soc\libsoc.a
+[110/114] Linking C static library esp-idf\xtensa\libxtensa.a
+[111/114] Linking C static library esp-idf\main\libmain.a
+[112/114] Linking C executable bootloader.elf
+[113/114] Generating binary image from built executable
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated C:/mn/nerd-os-rs-2.0.0/build_320x170/bootloader/bootloader.bin
+[114/114] C:\Windows\system32\cmd.exe /C "cd /D C:\mn\nerd-os-rs-2.0.0\build_320x170\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/esp/v5.3.6/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/mn/nerd-os-rs-2.0.0/build_320x170/bootloader/bootloader.bin"
+Bootloader binary size 0x5430 bytes. 0x2bd0 bytes (34%) free.
+[591/599] No install step for 'bootloader'
+[592/599] Completed 'bootloader'
+[593/599] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/displays/images/themes/themes.c.obj
+[594/599] Linking C static library esp-idf\main\libmain.a
+[595/599] Generating ld/sections.ld
+[596/599] Building C object CMakeFiles/esp-miner.elf.dir/project_elf_src_esp32s3.c.obj
+[597/599] Linking CXX executable esp-miner.elf
+C:/Espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/../lib/gcc/xtensa-esp-elf/13.2.0/../../../../xtensa-esp-elf/bin/ld.exe: warning: C:/Espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/../lib/gcc/xtensa-esp-elf/13.2.0/esp32s3/no-rtti/crtn.o: missing .note.GNU-stack section implies executable stack
+C:/Espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/../lib/gcc/xtensa-esp-elf/13.2.0/../../../../xtensa-esp-elf/bin/ld.exe: NOTE: This behaviour is deprecated and will be removed in a future version of the linker
+[598/599] Generating binary image from built executable
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated C:/mn/nerd-os-rs-2.0.0/build_320x170/esp-miner.bin
+[599/599] C:\Windows\system32\cmd.exe /C "cd /D C:\mn\nerd-os-rs-2.0.0\build_320x170\esp-idf\esptool_py && C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/esp/v5.3.6/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/mn/nerd-os-rs-2.0.0/build_320x170/partition_table/partition-table.bin C:/mn/nerd-os-rs-2.0.0/build_320x170/esp-miner.bin"
+esp-miner.bin binary size 0x3680b0 bytes. Smallest app partition is 0x400000 bytes. 0x97f50 bytes (15%) free.
