@@ -108,6 +108,21 @@ if (-not $Output) { $Output = if ($BigScreen) { 'esp-miner-factory-NerdQAxe++-2.
 # 320x170 image needs neither npm nor the node toolchain.
 $webArg = '-DBUILD_WEB=OFF'
 
+# dist/ is not tracked by git (main\http_server\axe-os\.gitignore), so a fresh
+# clone has no prebuilt Web UI and spiffsgen.py dies deep inside the build with
+# "given base directory ... does not exist". Check it up front instead.
+$webDist = Join-Path (Get-Location).Path 'main\http_server\axe-os\dist\axe-os'
+if (-not (Test-Path -LiteralPath $webDist)) {
+    Write-Host ''
+    Write-Host "ERROR: Web UI dist not found: $webDist" -ForegroundColor Red
+    Write-Host '       main\http_server\axe-os\dist is not tracked by git (fresh clone has none).'
+    Write-Host '       Copy it from a checkout that already has it:'
+    Write-Host '         Copy-Item "<other-checkout>\main\http_server\axe-os\dist" ".\main\http_server\axe-os\dist" -Recurse'
+    Write-Host '       or build it from source:'
+    Write-Host '         cd main\http_server\axe-os; npm ci; npm run build'
+    exit 2
+}
+
 # A build directory copied from another checkout (or left over from a failed
 # configure) cannot be reused: drop it instead of failing in CMake.
 $cache = Join-Path $buildDir 'CMakeCache.txt'
