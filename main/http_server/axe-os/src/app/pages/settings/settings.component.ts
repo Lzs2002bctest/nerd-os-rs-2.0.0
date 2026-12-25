@@ -133,10 +133,17 @@ export class SettingsComponent implements OnInit, OnDestroy {
         )
       ),
       tap(list => {
+        // the status badge compares against the newest stable release, and this
+        // is the only place the filtered list is seen
+        this.latestStableRelease =
+          list.find(r => !this.githubUpdateService.isPrereleaseTag(r.tag_name)) ?? list[0] ?? null;
+
         if (!this.selectedRelease || !list.find(r => r.id === this.selectedRelease!.id)) {
           this.selectedRelease = list[0] ?? null;
           this.updateSelectedReleaseDeps();
         }
+
+        this.updateVersionStatus();
       }),
       shareReplay({ refCount: true, bufferSize: 1 })
     );

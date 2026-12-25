@@ -44,6 +44,13 @@ describe('GithubUpdateService', () => {
     expect(service.compareVersions('2.0.0-alpha.1', 'v2.0.0-alpha.1')).toBe(0);
   });
 
+  it('ignores the display layout a build appends to its version', () => {
+    expect(service.compareVersions('2.0.0 480*320', 'v2.0.0')).toBe(0);
+    expect(service.compareVersions('2.0.0 320x170', 'v2.0.0')).toBe(0);
+    expect(service.compareVersions('2.0.0 480*320', 'v2.1.0')).toBe(-1);
+    expect(service.compareVersions('2.0.0 480*320', 'v1.9.0')).toBe(1);
+  });
+
   it('recognizes pre-release tags', () => {
     expect(service.isPrereleaseTag('v2.0.0-alpha.1')).toBeTrue();
     expect(service.isPrereleaseTag('v2.0.0-rc.1')).toBeTrue();
