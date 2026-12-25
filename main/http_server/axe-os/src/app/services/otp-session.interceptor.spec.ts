@@ -44,9 +44,9 @@ describe('OtpSessionInterceptor', () => {
   });
 
   it('does not leak the OTP session header to external origins', () => {
-    http.get('https://api.github.com/repos/shufps/nerd-os-rs/releases/latest').subscribe();
+    http.get('https://api.github.com/repos/Lzs2002bctest/nerd-os-rs-2.0.0/releases/latest').subscribe();
 
-    const req = httpMock.expectOne('https://api.github.com/repos/shufps/nerd-os-rs/releases/latest');
+    const req = httpMock.expectOne('https://api.github.com/repos/Lzs2002bctest/nerd-os-rs-2.0.0/releases/latest');
     expect(req.request.headers.has('X-OTP-Session')).toBeFalse();
     req.flush({});
   });

@@ -42,7 +42,7 @@ export enum UpdateStatus {
 export class GithubUpdateService {
 
   private readonly baseReleasesUrl =
-    'https://api.github.com/repos/shufps/nerd-os-rs/releases';
+    'https://api.github.com/repos/Lzs2002bctest/nerd-os-rs-2.0.0/releases';
 
   constructor(
     private httpClient: HttpClient

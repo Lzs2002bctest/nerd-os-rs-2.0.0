@@ -67,6 +67,8 @@ export class SettingsComponent implements OnInit, OnDestroy {
   private rebootCheckInterval?: any;
 
   private normalizedModel: string = '';
+  /** display layout of this build, e.g. `480x320` (the standard build is `320x170`) */
+  private layoutSuffix: string = '320x170';
 
   public keepConfigCtrl = new FormControl<boolean>(true);
   public includePrereleasesCtrl = new FormControl<boolean>(false);
@@ -100,6 +102,11 @@ export class SettingsComponent implements OnInit, OnDestroy {
         // Replace 'γ' with 'Gamma' if present and remove spaces
         // Keep special characters like + as GitHub releases use them
         this.normalizedModel = this.normalizeModel(this.deviceModel)
+        // the release assets carry the display layout (a 480x320 image on a
+        // 320x170 panel would be the wrong build); the 480x320 build marks it
+        // in its version string, e.g. `2.0.0 480*320`
+        const layout = /(\d{3,4})\s*[*x×]\s*(\d{3,4})/.exec(this.currentVersion || '');
+        this.layoutSuffix = layout ? `${layout[1]}x${layout[2]}` : '320x170';
         this.expectedFileName = `esp-miner-${this.normalizedModel}.bin`;
 
         console.log('Device model from API:', this.deviceModel);
@@ -118,7 +125,7 @@ export class SettingsComponent implements OnInit, OnDestroy {
         this.githubUpdateService.getReleases(include).pipe(
           map(list =>
             (list ?? []).filter(r =>
-              r.assets?.some(a => a.name === this.buildFactoryNameFor(r))
+              r.assets?.some(a => this.factoryNameCandidates(r).includes(a.name))
             )
           ),
           // e.g. GitHub's rate limit: an empty list, toggling still works
@@ -388,7 +395,7 @@ export class SettingsComponent implements OnInit, OnDestroy {
     console.log('Looking for file:', filename);
     console.log('Device model:', this.deviceModel);
     //console.log('Available assets:', this.selectedRelease?.assets?.map(a => a.name) ?? []);
-    const asset = this.githubUpdateService.findAsset(this.selectedRelease, filename);
+    const asset = this.findFactoryAsset(this.selectedRelease);
     if (!asset) {
       this.toastrService.danger(`File "${filename}" not found.`, 'Error', { duration: 10000 });
       return;
@@ -483,9 +490,12 @@ export class SettingsComponent implements OnInit, OnDestroy {
    * Get filtered assets (only matching factory firmware)
    */
   public getFilteredAssets(): any[] {
-    return this.latestStableRelease?.assets?.filter(asset =>
-      asset.name === this.expectedFactoryFilename
-    ) ?? [];
+    const release = this.latestStableRelease;
+    if (!release) {
+      return [];
+    }
+    const names = this.factoryNameCandidates(release);
+    return release.assets?.filter(asset => names.includes(asset.name)) ?? [];
   }
 
   // settings.component.ts
@@ -504,7 +514,36 @@ export class SettingsComponent implements OnInit, OnDestroy {
 
   // Helper to build expected factory filename for a given release
   private buildFactoryNameFor(release: GithubRelease): string {
-    return `esp-miner-factory-${this.normalizedModel}-${release.tag_name}.bin`;
+    return this.factoryNameCandidates(release)[0];
+  }
+
+  /**
+   * Factory asset names a release may use, best match first: the per-layout
+   * name (`...-<tag>-480x320.bin`, what the release assets use), then the
+   * plain `...-<tag>.bin`, each with and without the `v` of the tag.
+   */
+  private factoryNameCandidates(release: GithubRelease): string[] {
+    const model = this.normalizedModel;
+    const tag = release.tag_name;
+    const plain = tag.replace(/^v/, '');
+    const names = [
+      `esp-miner-factory-${model}-${plain}-${this.layoutSuffix}.bin`,
+      `esp-miner-factory-${model}-${tag}-${this.layoutSuffix}.bin`,
+      `esp-miner-factory-${model}-${tag}.bin`,
+      `esp-miner-factory-${model}-${plain}.bin`,
+    ];
+    return [...new Set(names)];
+  }
+
+  /** The factory asset of `release` for this device's layout, if there is one. */
+  private findFactoryAsset(release: GithubRelease): any | undefined {
+    for (const name of this.factoryNameCandidates(release)) {
+      const asset = this.githubUpdateService.findAsset(release, name);
+      if (asset) {
+        return asset;
+      }
+    }
+    return undefined;
   }
 
   public getAppVersion() {

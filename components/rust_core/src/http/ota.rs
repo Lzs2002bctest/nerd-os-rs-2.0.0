@@ -85,7 +85,7 @@ pub fn receive_upload(
 
 /// The release downloads of the Rust firmware's repository: switching between
 /// the Rust and the C firmware only goes through the web flasher.
-const GITHUB_REPO: &[u8] = b"https://github.com/shufps/nerd-os-rs/releases/download/";
+const GITHUB_REPO: &[u8] = b"https://github.com/Lzs2002bctest/nerd-os-rs-2.0.0/releases/download/";
 
 /// Percent-decoding (either case); other bytes as they are.
 fn percent_decode(s: &[u8]) -> Vec<u8> {
@@ -243,17 +243,17 @@ mod tests {
 
     #[test]
     fn factory_urls() {
-        const R: &str = "https://github.com/shufps/nerd-os-rs/releases/download";
+        const R: &str = "https://github.com/Lzs2002bctest/nerd-os-rs-2.0.0/releases/download";
         let ok = format!("{R}/v1.0/factory.bin");
         assert!(factory_url_ok(ok.as_bytes()));
         assert!(factory_url_ok(&ok.to_ascii_uppercase().into_bytes()));
         for bad in [
             // the C firmware's releases: only via the web flasher
-            "https://github.com/shufps/ESP-Miner-NerdQAxePlus/releases/download/v1.0/factory.bin"
+            "https://github.com/Lzs2002bctest/ESP-Miner-NerdQAxePlus/releases/download/v1.0/factory.bin"
                 .to_string(),
-            "https://github.com/shufps/nerd-os-rsx/releases/download/v1/f.bin".to_string(),
-            "https://github.com/shufps/x".to_string(),
-            "https://github.com/shufpsx/y".to_string(),
+            "https://github.com/Lzs2002bctest/nerd-os-rs-2.0.0x/releases/download/v1/f.bin".to_string(),
+            "https://github.com/Lzs2002bctest/x".to_string(),
+            "https://github.com/Lzs2002bctestx/y".to_string(),
             format!("{R}/../../../ESP-Miner-NerdQAxePlus/releases/download/v1/f.bin"),
             format!("{R}/%2e%2e/other"),
             format!("{R}/%2E%2e/other"),
