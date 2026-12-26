@@ -3,6 +3,7 @@
 set(COMPONENT_SRCS
     "./displays/images/ui_font_DigitalNumbers16.c"
     "./displays/images/ui_font_DigitalNumbers28.c"
+    "./displays/images/ui_font_OpenSansBold9.c"
     "./displays/images/ui_font_OpenSansBold13.c"
     "./displays/images/ui_font_OpenSansBold14.c"
     "./displays/images/ui_font_OpenSansBold24.c"
@@ -20,9 +21,13 @@ set(COMPONENT_SRCS
 # Extra fonts used by the 480x320 layout.
 if(DISPLAY_BIGSCREEN)
     list(APPEND COMPONENT_SRCS
-        "./displays/images/ui_font_DigitalNumbers40.c"
+        "./displays/images/ui_font_DigitalNumbers36.c"
         "./displays/images/ui_font_OpenSansBold17.c"
+        "./displays/images/ui_font_OpenSansBold32.c"
+        "./displays/images/ui_font_OpenSansBold36.c"
         "./displays/images/ui_font_vt323_66.c"
+        "./displays/images/ui_font_vt323_46.c"
+        "./displays/images/ui_font_vt323_28.c"
         "./displays/images/ui_font_vt323_40.c"
     )
 endif()

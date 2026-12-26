@@ -32,6 +32,7 @@ macro_rules! asset {
 extern "C" {
     static ui_font_DigitalNumbers16: Font;
     static ui_font_DigitalNumbers28: Font;
+    static ui_font_OpenSansBold9: Font;
     static ui_font_OpenSansBold13: Font;
     static ui_font_OpenSansBold14: Font;
     static ui_font_OpenSansBold24: Font;
@@ -48,9 +49,13 @@ extern "C" {
 #[cfg(bigscreen_480x320)]
 #[allow(non_upper_case_globals)]
 extern "C" {
-    static ui_font_DigitalNumbers40: Font;
+    static ui_font_DigitalNumbers36: Font;
     static ui_font_OpenSansBold17: Font;
+    static ui_font_OpenSansBold32: Font;
+    static ui_font_OpenSansBold36: Font;
     static ui_font_vt323_66: Font;
+    static ui_font_vt323_46: Font;
+    static ui_font_vt323_28: Font;
     static ui_font_vt323_40: Font;
 }
 
@@ -483,11 +488,15 @@ fn f_param() -> &'static Font {
         asset!(ui_font_OpenSansBold14)
     }
 }
+/// The firmware version under the model name: half the `f_param()` size.
+fn f_version() -> &'static Font {
+    asset!(ui_font_OpenSansBold9)
+}
 /// The hashrate on the mining/settings screens.
 fn f_hashrate() -> &'static Font {
     #[cfg(bigscreen_480x320)]
     {
-        asset!(ui_font_DigitalNumbers40)
+        asset!(ui_font_DigitalNumbers36)
     }
     #[cfg(not(bigscreen_480x320))]
     {
@@ -506,10 +515,17 @@ fn f_efficiency() -> &'static Font {
     }
 }
 /// The hashrate and temperature of the BTC screen: one step below `f24()` in
-/// the 480x320 build (OpenSansBold24 instead of 45) so the digits stay inside
+/// the 480x320 build (OpenSansBold36 instead of 45) so the digits stay inside
 /// their badge artwork; the 320x170 build keeps its OpenSansBold24.
 fn f_btc_readout() -> &'static Font {
-    asset!(ui_font_OpenSansBold24)
+    #[cfg(bigscreen_480x320)]
+    {
+        asset!(ui_font_OpenSansBold36)
+    }
+    #[cfg(not(bigscreen_480x320))]
+    {
+        asset!(ui_font_OpenSansBold24)
+    }
 }
 fn f_ip() -> &'static Font {
     #[cfg(bigscreen_480x320)]
@@ -525,7 +541,7 @@ fn f_ip() -> &'static Font {
 fn f_error_title() -> &'static Font {
     #[cfg(bigscreen_480x320)]
     {
-        asset!(ui_font_vt323_66)
+        asset!(ui_font_vt323_46)
     }
     #[cfg(not(bigscreen_480x320))]
     {
@@ -535,11 +551,26 @@ fn f_error_title() -> &'static Font {
 fn f_error_code() -> &'static Font {
     #[cfg(bigscreen_480x320)]
     {
-        asset!(ui_font_vt323_40)
+        asset!(ui_font_vt323_28)
     }
     #[cfg(not(bigscreen_480x320))]
     {
         asset!(ui_font_vt323_21)
+    }
+}
+
+/// The error overlay's box: (width, height, vertical offset) in 320x170 units.
+/// The 480x320 one is a 70% scale of the authored box, with the popup fonts
+/// scaled by the same 70% (vt323_46 for the title, vt323_28 for the line
+/// below), so the box covers less of the readout panels and keeps its look.
+fn error_box() -> (i16, i16, i16) {
+    #[cfg(bigscreen_480x320)]
+    {
+        (196, 56, -14)
+    }
+    #[cfg(not(bigscreen_480x320))]
+    {
+        (278, 80, -20)
     }
 }
 
@@ -813,6 +844,21 @@ fn mining_screen(l: &Lvgl, t: &Theme) -> (Obj, Mining) {
         font: f14(),
     });
     asic.set_text(l, board_model(true));
+    // The firmware version, on the line below the model ("V2.0.0").
+    let version = lb(L {
+        x: 111,
+        y: -56,
+        align: lv::CENTER,
+        text: c"",
+        color: 0x404040,
+        talign: lv::TEXT_CENTER,
+        font: f_version(),
+    });
+    let mut v = crate::net::mdns::fw_version();
+    v.truncate(v.find(' ').unwrap_or(v.len()));
+    if !v.is_empty() {
+        version.set_text_str(l, &format!("V{v}"));
+    }
     s.on_screen_loaded(l, on_screen_loaded);
 
     let net = s.image(l);
@@ -1238,6 +1284,7 @@ impl Ui {
         self.message_box(l, c"MINING PAUSED", "resume in the web UI", color(0xffb000));
     }
 
+
     /// The error overlay's box: a title and a line below, in `fg`.
     fn message_box(&mut self, l: &Lvgl, msg: &CStr, sub: &str, fg: raw::lv_color_t) {
         self.hide_error(l);
@@ -1245,8 +1292,9 @@ impl Ui {
             return;
         };
         let c = scr.container(l);
-        c.size(l, sx(278), sy(80))
-            .align(l, lv::CENTER, 0, sy(-20))
+        let (w, h, dy) = error_box();
+        c.size(l, sx(w), sy(h))
+            .align(l, lv::CENTER, 0, sy(dy))
             .clear_flag(l, raw::LV_OBJ_FLAG_SCROLLABLE);
         c.bg_color(l, color(0x111111)).border(l, sx(2), Some(fg));
         let e = c.label(l);
