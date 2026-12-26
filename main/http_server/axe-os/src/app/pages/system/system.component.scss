@@ -35,7 +35,8 @@
   overflow: auto;
   contain: strict;
   will-change: scroll-position;
-  background-color: #0D1117;
+  background-color: #000000;
+  color: #00bb00;
 
   font-family: ui-monospace, monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New";
   white-space: pre; /* stable wrapping for terminal-like logs */
@@ -53,7 +54,8 @@
   line-height: 18px;      /* must match logItemSize */
   padding: 0 0 0 10px;
   margin: 0;
-  background-color: #0D1117;
+  background-color: #000000;
+  color: #00bb00;
 
   /* optional: allow horizontal scroll for long lines */
   overflow-x: auto;
