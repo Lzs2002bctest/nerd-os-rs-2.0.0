@@ -503,16 +503,16 @@ pub fn profile(board: BoardId, d: &Detect) -> Profile {
                 Profile {
                     num_phases: 6,
                     imax: 240,
-                    ifault: 235.0,
-                    max_pin: 300.0,
+                    ifault: 360.0,
+                    max_pin: 360.0,
                     min_pin: 30.0,
-                    max_current_a: 25.0,
+                    max_current_a: 30.0,
                     tps53667: true,
                     frequencies: f,
                     abs_max_frequency: 850,
                     voltages: v,
-                    default_frequency: 700,
-                    default_voltage_mv: 1210,
+                    default_frequency: 750,
+                    default_voltage_mv: 1250,
                     ..base
                 }
             } else {
@@ -520,10 +520,10 @@ pub fn profile(board: BoardId, d: &Detect) -> Profile {
                 Profile {
                     num_phases: 4,
                     imax: 180,
-                    ifault: 160.0,
-                    max_pin: 250.0,
+                    ifault: 360.0,
+                    max_pin: 350.0,
                     min_pin: 50.0,
-                    max_current_a: 20.0,
+                    max_current_a: 30.0,
                     ..base
                 }
             }
@@ -588,7 +588,7 @@ fn q1370() -> Profile {
         asic_count: 4,
         num_phases: 4,
         imax: 123,
-        ifault: 160.0,
+        ifault: 360.0,
         job_interval_ms: 500,
         default_frequency: 600,
         default_voltage_mv: 1150,
