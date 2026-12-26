@@ -111,7 +111,9 @@ $buildDir = if ($BuildDir) { $BuildDir }
     elseif ($BigScreen) { if ($Board -eq 'NERDQAXEPLUS2') { 'build' } else { "build_480x320_$Board" } }
     elseif ($Board -eq 'NERDQAXEPLUS2') { 'build_320x170' } else { "build_$Board" }
 if (-not $Output) {
-    # model names as the device reports them (see "Supported boards" in readme.md)
+    # model names as the device reports them, with the Web UI's normalizeModel
+    # applied (it turns the 'γ' of the gamma boards into 'Gamma', keeping the
+    # hyphen), so the release asset name matches factoryNameCandidates
     $models = @{
         NERDQAXEPLUS2   = 'NerdQAxe++'
         NERDQAXEPLUS    = 'NerdQAxe+'
@@ -119,9 +121,9 @@ if (-not $Output) {
         NERDAXEGAMMA    = 'NerdAxeGamma'
         NERDAXEGAIA     = 'NerdAxeGaia'
         NERDQX          = 'NerdQX'
-        NERDHAXEGAMMA   = 'NerdHaxeGamma'
+        NERDHAXEGAMMA   = 'NerdHaxe-Gamma'
         NERDOCTAXEPLUS  = 'NerdOCTAXE+'
-        NERDOCTAXEGAMMA = 'NerdOCTAXEGamma'
+        NERDOCTAXEGAMMA = 'NerdOCTAXE-Gamma'
         NERDEKO         = 'NerdEKO'
     }
     $model = if ($models.ContainsKey($Board)) { $models[$Board] } else { $Board }
