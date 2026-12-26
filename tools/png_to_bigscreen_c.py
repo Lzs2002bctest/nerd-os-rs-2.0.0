@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""Regenerate the 480x320 LVGL C images for the NerdQaxePlus2 theme from PNGs.
+"""Regenerate the 480x320 LVGL C images of a theme from its PNGs.
 
-Reads  main/displays/images/themes/NerdQaxePlus2/Raw Images/resized_<screen>.png
-Writes main/displays/images/themes/NerdQaxePlus2/bigscreen/ui_img_<screen>_png.c
+Reads   main/displays/images/themes/<theme>/Raw Images/resized_<screen>.png
+Writes  main/displays/images/themes/<theme>/bigscreen/ui_img_<screen>_png.c
+
+The artwork is authored for the 320x170 panel; the 480x320 variant is the same
+art stretched to the wide panel (a Lanczos resize, which is what the upstream
+NerdQaxePlus2 resized_*.png files are). `--resize` creates the missing
+resized_*.png from Raw Images/<screen>.png at --width/--height.
 
 Output format matches the existing files: LV_IMG_CF_INDEXED_8BIT (256-entry
 BGRA8888 palette + 8-bit indices), RGB565 values stored MSB-first because the
@@ -19,9 +24,7 @@ import sys
 from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-THEME = "NerdQaxePlus2"
-THEME_DIR = ROOT / "main/displays/images/themes" / THEME
-RAW_DIR = THEME_DIR / "Raw Images"
+THEMES = ROOT / "main" / "displays" / "images" / "themes"
 
 
 def load_rgb(png: pathlib.Path) -> Image.Image:
@@ -56,13 +59,13 @@ def encode_palette_entry(val: int) -> bytes:
     return bytes(((b << 3) | (b >> 2), (g << 2) | (g >> 4), (r << 3) | (r >> 2), 255))
 
 
-def make_c(screen: str, png_name: str, w: int, h: int, palette, indices: bytes, quantized: bool) -> str:
+def make_c(theme: str, screen: str, png_name: str, w: int, h: int, palette, indices: bytes, quantized: bool) -> str:
     palette_bytes = bytearray()
     for val in palette[:256]:
         palette_bytes.extend(encode_palette_entry(val))
     raw = bytes(palette_bytes) + indices
     lines = ['    ' + ', '.join(f'0x{x:02X}' for x in raw[i:i + 16]) + ',' for i in range(0, len(raw), 16)]
-    var = f"ui_img_{THEME}_{screen}_png"
+    var = f"ui_img_{theme}_{screen}_png"
     kind = "quantized 256-color" if quantized else "lossless"
     return (
         '#include "lvgl.h"\n\n'
@@ -96,26 +99,51 @@ def write_preview(out_path: pathlib.Path, w: int, h: int, palette, indices: byte
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--theme", default="NerdQaxePlus2", help="theme directory name (default: NerdQaxePlus2)")
+    ap.add_argument("--width", type=int, default=480)
+    ap.add_argument("--height", type=int, default=320)
+    ap.add_argument("--resize", action="store_true",
+                    help="create Raw Images/resized_*.png from Raw Images/<screen>.png when missing")
     ap.add_argument("--preview-dir", help="also write decoded preview PNGs here")
     args = ap.parse_args()
+
+    theme_dir = THEMES / args.theme
+    raw_dir = theme_dir / "Raw Images"
+    if not raw_dir.is_dir():
+        sys.exit(f"No {raw_dir}")
+
+    if args.resize:
+        for png in sorted(raw_dir.glob("*.png")):
+            if png.name.startswith("resized_"):
+                continue
+            out = raw_dir / f"resized_{png.name}"
+            if out.exists():
+                continue
+            im = load_rgb(png)
+            im.resize((args.width, args.height), Image.LANCZOS).save(out)
+            print(f"{out.name}: {im.size[0]}x{im.size[1]} -> {args.width}x{args.height}")
+
     preview_dir = pathlib.Path(args.preview_dir) if args.preview_dir else None
     if preview_dir:
         preview_dir.mkdir(parents=True, exist_ok=True)
 
-    pngs = sorted(RAW_DIR.glob("resized_*.png"))
+    pngs = sorted(raw_dir.glob("resized_*.png"))
     if not pngs:
-        sys.exit(f"No resized_*.png found in {RAW_DIR}")
+        sys.exit(f"No resized_*.png found in {raw_dir} (use --resize)")
 
     for png in pngs:
         screen = png.stem[len("resized_"):]
         im = load_rgb(png)
         w, h = im.size
         palette, indices, quantized = to_indexed(im)
-        out = THEME_DIR / "bigscreen" / f"ui_img_{screen}_png.c"
+        out = theme_dir / "bigscreen" / f"ui_img_{screen}_png.c"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(make_c(screen, png.name, w, h, palette, indices, quantized), encoding="ascii", newline="\n")
+        out.write_text(
+            make_c(args.theme, screen, png.name, w, h, palette, indices, quantized),
+            encoding="ascii", newline="\n")
         used = len(set(indices))
-        print(f"{out.name}: {w}x{h}, {used} colors, {'quantized' if quantized else 'lossless'}, {1024 + len(indices)} bytes")
+        print(f"{out.name}: {w}x{h}, {used} colors, {'quantized' if quantized else 'lossless'}, "
+              f"{1024 + len(indices)} bytes")
         if preview_dir:
             write_preview(preview_dir / f"{screen}.png", w, h, palette, indices)
 

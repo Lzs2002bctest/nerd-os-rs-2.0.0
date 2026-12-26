@@ -15,13 +15,17 @@ endif()
 
 message(STATUS "Selected board: $ENV{BOARD}")
 
-# Optional 480x320 display build for the NerdQAxe++ (LilyGO T-Display-S3 3.5").
+# Optional 480x320 display build (LilyGO T-Display-S3 3.5").
 # The UI is authored for 320x170 and scaled by the Rust display code.
+# Every board below ships a bigscreen/ artwork variant (generated from its
+# 320x170 artwork with tools/png_to_bigscreen_c.py --theme <Theme> --resize).
 # Stored in the CMake cache so a later `idf.py build` without the environment
 # variable keeps the configured display mode.
+set(BIGSCREEN_BOARDS NERDQAXEPLUS2 NERDQX NERDEKO NERDOCTAXEGAMMA Q1370)
 if(DEFINED ENV{BIGSCREEN} AND "$ENV{BIGSCREEN}" STREQUAL "1")
-    if(NOT "$ENV{BOARD}" STREQUAL "NERDQAXEPLUS2")
-        message(FATAL_ERROR "BIGSCREEN=1 is only supported with BOARD=NERDQAXEPLUS2")
+    if(NOT "$ENV{BOARD}" IN_LIST BIGSCREEN_BOARDS)
+        message(FATAL_ERROR
+            "BIGSCREEN=1 is only supported with BOARD=${BIGSCREEN_BOARDS} (got $ENV{BOARD})")
     endif()
     set(DISPLAY_BIGSCREEN ON)
 else()

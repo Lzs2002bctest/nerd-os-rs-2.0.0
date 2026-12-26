@@ -17,6 +17,9 @@
 param(
     # Also generate the NVS config (from the CSV) and merge the factory image.
     [switch]$Factory,
+    # Target board, as the BOARD compile definition; see "Supported boards" in
+    # readme.md (NERDAXEGAMMA, NERDQX, NERDHAXEGAMMA, ...).
+    [string]$Board = 'NERDQAXEPLUS2',
     # Provisioning CSV; default is the board file shipped in the repo.
     [string]$Config = 'NERDQAXEPLUS2.cvs',
     # Merged image name (only used with -Factory); default depends on the layout.
@@ -67,7 +70,7 @@ foreach ($c in @('C:\m\ccache', (Join-Path $PSScriptRoot '.ccache')) ) {
     if (Test-Path -LiteralPath $c) { $env:CCACHE_DIR = $c; $env:CCACHE_TEMPDIR = $c; break }
 }
 
-$env:BOARD = 'NERDQAXEPLUS2'
+$env:BOARD = $Board
 $env:BIGSCREEN = if ($BigScreen) { '1' } else { '0' }
 $env:RUSTUP_TOOLCHAIN = 'esp'
 
@@ -101,8 +104,30 @@ if ($clangBin) {
 $py = Join-Path $env:IDF_PYTHON_ENV_PATH 'Scripts\python.exe'
 if (-not (Test-Path $py)) { $py = (Get-Command python).Source }
 $idfPy = Join-Path $idf 'tools\idf.py'
-$buildDir = if ($BuildDir) { $BuildDir } elseif ($BigScreen) { 'build' } else { 'build_320x170' }
-if (-not $Output) { $Output = if ($BigScreen) { 'esp-miner-factory-NerdQAxe++-2.0.0-480x320.bin' } else { 'esp-miner-factory-NerdQAxe++-2.0.0-320x170.bin' } }
+if ($BigScreen -and $Board -notin @('NERDQAXEPLUS2', 'NERDQX', 'NERDEKO', 'NERDOCTAXEGAMMA', 'Q1370')) {
+    throw "the 480x320 layout is wired for NERDQAXEPLUS2, NERDQX, NERDEKO, NERDOCTAXEGAMMA and Q1370 only (see BIGSCREEN_BOARDS in CMakeLists.txt)"
+}
+$buildDir = if ($BuildDir) { $BuildDir }
+    elseif ($BigScreen) { if ($Board -eq 'NERDQAXEPLUS2') { 'build' } else { "build_480x320_$Board" } }
+    elseif ($Board -eq 'NERDQAXEPLUS2') { 'build_320x170' } else { "build_$Board" }
+if (-not $Output) {
+    # model names as the device reports them (see "Supported boards" in readme.md)
+    $models = @{
+        NERDQAXEPLUS2   = 'NerdQAxe++'
+        NERDQAXEPLUS    = 'NerdQAxe+'
+        NERDAXE         = 'NerdAxe'
+        NERDAXEGAMMA    = 'NerdAxeGamma'
+        NERDAXEGAIA     = 'NerdAxeGaia'
+        NERDQX          = 'NerdQX'
+        NERDHAXEGAMMA   = 'NerdHaxeGamma'
+        NERDOCTAXEPLUS  = 'NerdOCTAXE+'
+        NERDOCTAXEGAMMA = 'NerdOCTAXEGamma'
+        NERDEKO         = 'NerdEKO'
+    }
+    $model = if ($models.ContainsKey($Board)) { $models[$Board] } else { $Board }
+    $layout = if ($BigScreen) { '480x320' } else { '320x170' }
+    $Output = "esp-miner-factory-$model-2.0.0-$layout.bin"
+}
 
 # The Web UI is taken from main\http_server\axe-os\dist (already built) so the
 # 320x170 image needs neither npm nor the node toolchain.
@@ -158,6 +183,11 @@ if (-not $Factory) {
 }
 
 # --- factory image: NVS config at 0x9000 + bootloader/table/app/www/ota -----
+# Without -Config the board's own file is used (NERDHAXEGAMMA.cvs for
+# -Board NERDHAXEGAMMA), falling back to the Plus2 one.
+if (-not $PSBoundParameters.ContainsKey('Config') -and (Test-Path -LiteralPath "$Board.cvs")) {
+    $Config = "$Board.cvs"
+}
 if (-not (Test-Path -LiteralPath $Config)) { throw "provisioning CSV '$Config' not found" }
 
 # nvs partition size from partitions.csv (nvs, data, nvs, 0x9000, 0x6000)
