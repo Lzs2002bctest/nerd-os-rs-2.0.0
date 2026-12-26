@@ -505,6 +505,12 @@ fn f_efficiency() -> &'static Font {
         asset!(ui_font_DigitalNumbers16)
     }
 }
+/// The hashrate and temperature of the BTC screen: one step below `f24()` in
+/// the 480x320 build (OpenSansBold24 instead of 45) so the digits stay inside
+/// their badge artwork; the 320x170 build keeps its OpenSansBold24.
+fn f_btc_readout() -> &'static Font {
+    asset!(ui_font_OpenSansBold24)
+}
 fn f_ip() -> &'static Font {
     #[cfg(bigscreen_480x320)]
     {
@@ -976,7 +982,7 @@ fn btc_screen(l: &Lvgl, t: &Theme) -> (Obj, Btc) {
         text: c"500,0",
         color: 0x000000,
         talign: lv::TEXT_RIGHT,
-        font: f24(),
+        font: f_btc_readout(),
     });
     let temp = lb(L {
         x: 261,
@@ -985,7 +991,7 @@ fn btc_screen(l: &Lvgl, t: &Theme) -> (Obj, Btc) {
         text: c"24",
         color: 0x000000,
         talign: lv::TEXT_RIGHT,
-        font: f24(),
+        font: f_btc_readout(),
     });
     s.on_screen_loaded(l, on_screen_loaded);
     (
